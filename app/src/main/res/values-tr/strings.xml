@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">4 Yıllık RSU, Vergi ve COLA Teklif Terminali</string>
+    <string name="widget_name">CompPrism En İyi Teklif</string>
+    <string name="widget_description">En avantajlı iş teklifinizi 4 yıllık COLA net kazancı ve 1. yıl RSU cliff\'i ile gösterir.</string>
+    <string name="widget_empty_state">4 yıllık COLA değerini takip etmek için CompPrism\'e teklif ekleyin.</string>
+    <string name="shortcut_new_offer_short">Yeni Teklif</string>
+    <string name="shortcut_new_offer_long">İş Teklifi Ekle</string>
+    <string name="shortcut_extract_offer_short">Teklifi Ayrıştır</string>
+    <string name="shortcut_extract_offer_long">Teklif Mektubunu Oku</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">Ayarlar ve bulut senkronizasyonu</string>
+    <string name="cd_export">Karşılaştırmayı dışa aktar ve paylaş</string>
+    <string name="cd_counter_offer">Karşı teklif simülatörü</string>
+    <string name="cd_close_sheet">Kapat</string>
+    <string name="cd_edit_offer">Teklifi düzenle</string>
+    <string name="cd_inspect_vesting">4 yıllık hak ediş çekmecesini incele</string>
+    <string name="badge_pro_active">PRO</string>
+    <string name="badge_upgrade_pro">Pro\'ya Geç</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">İş Tekliflerini Tahmin Yürütmeden Karşılaştırın</string>
+    <string name="empty_subtitle" formatted="false">4 yıllık RSU cliff\'lerini, imza bonusu geri ödeme şartlarını, marjinal vergi yükünü ve satın alma gücü COLA\'sını yan yana modelleyin — %100 çevrimdışı.</string>
+    <string name="action_create_first_offer">İlk Teklifi Oluştur</string>
+    <string name="action_load_sample_offers">2 Örnek Teklif Yükle</string>
+    <string name="action_paste_offer_letter">Teklif Mektubunu Yapıştır veya Tara</string>
+    <string name="action_add_offer">Teklif Ekle</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">Lider:</string>
+    <string name="summary_advantage_format">+%1$s 4Y COLA avantajı</string>
+    <string name="summary_single_offer_hint">Yan yana karşılaştırmak için ikinci bir teklif ekleyin.</string>
+    <string name="matrix_section_title">Yan Yana Teklif Matrisi</string>
+    <string name="matrix_mode_cola">COLA Gerçek Net</string>
+    <string name="matrix_mode_nominal">Nominal Net</string>
+    <string name="matrix_stretch_bonus">Performans Bonusu</string>
+    <string name="matrix_row_city_cola">Şehir &amp; COLA Endeksi</string>
+    <string name="matrix_row_base_y1">1. Yıl Baz Maaş</string>
+    <string name="matrix_row_target_bonus">Yıllık Bonus</string>
+    <string name="matrix_row_rsu_4y">4Y RSU Hibe</string>
+    <string name="matrix_row_vesting_curve">Hak Ediş Takvimi</string>
+    <string name="matrix_row_y1_cliff">1. Yıl RSU Cliff\'i</string>
+    <string name="matrix_row_signon_relo">İmza Bonusu + Taşınma</string>
+    <string name="matrix_row_401k">4Y Emeklilik Katkısı</string>
+    <string name="matrix_row_tax_drag">4Y Tahmini Vergi Yükü</string>
+    <string name="matrix_row_4y_gross">4Y Brüt Toplam</string>
+    <string name="matrix_row_4y_net">4Y Net Ele Geçen</string>
+    <string name="matrix_row_4y_cola">4Y COLA Gerçek Satın Alma Gücü</string>
+    <string name="matrix_row_avg_annual">Ort. Yıllık Net/COLA</string>
+    <string name="matrix_inspect_vesting_cta">4Y Hak Ediş Çekmecesi</string>
+    <string name="free_tier_two_offer_note">Ücretsiz sürüm 2 aktif teklifi karşılaştırır. Sınırsız sütun için Pro\'ya yükseltin.</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">4 Yıllık RSU Cliff &amp; Hisse Duyarlılığı</string>
+    <string name="canvas_section_subtitle">Net maaşınızı stres testine tabi tutmak için hisse senedi hareketini, COLA\'yı veya vergi oranını sürükleyin.</string>
+    <string name="canvas_legend_base">Baz</string>
+    <string name="canvas_legend_bonus">Bonus + İmza</string>
+    <string name="canvas_legend_rsu">RSU Hak Ediş</string>
+    <string name="canvas_legend_tax">Vergi Yükü</string>
+    <string name="label_stock_multiplier">Hisse Fiyatı Değişimi: %1$s</string>
+    <string name="label_cola_override">COLA Endeksi Geçersiz Kılma: %1$s</string>
+    <string name="label_cola_default">COLA Geçersiz Kılma: Teklif Başına</string>
+    <string name="label_tax_override">Marjinal Vergi Geçersiz Kılma: %1$s</string>
+    <string name="label_tax_default">Vergi Geçersiz Kılma: Teklif Başına</string>
+    <string name="action_reset_sensitivity">Kaydırıcıları Sıfırla</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — 4 Yıllık Hak Ediş Çekmecesi</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">1 Yıl Cliff (A12)</string>
+    <string name="drawer_quarterly_badge">Üç Aylık Hak Ediş</string>
+    <string name="drawer_clawback_format">İmza bonusu geri ödeme süresi: %1$d ay</string>
+    <string name="drawer_year_header">Yıl %1$d</string>
+    <string name="drawer_gross_label">Brüt</string>
+    <string name="drawer_tax_label">Vergi Yükü</string>
+    <string name="drawer_net_label">Net Nakit</string>
+    <string name="drawer_cola_label">COLA Gerçek</string>
+    <string name="drawer_quarter_format">Ç%1$d (A%2$d): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">Yeni İş Teklifi</string>
+    <string name="editor_title_edit">İş Teklifini Düzenle</string>
+    <string name="field_company">Şirket Adı</string>
+    <string name="field_role">Rol / Seviye</string>
+    <string name="field_city_preset">Şehir COLA Hazır Ayarı</string>
+    <string name="field_cola_index">COLA Endeksi (100 = ABD Ortalaması)</string>
+    <string name="field_base_salary">Baz Maaş (USD/yıl)</string>
+    <string name="field_base_growth" formatted="false">Yıllık Performans Artışı (%)</string>
+    <string name="field_target_bonus" formatted="false">Hedef Bonus (%)</string>
+    <string name="field_stretch_bonus" formatted="false">Performans Bonusu (%)</string>
+    <string name="field_sign_on">İmza Bonusu (USD)</string>
+    <string name="field_clawback_months">İmza Bonusu Geri Ödemesi (Ay)</string>
+    <string name="field_relocation">Taşınma Desteği (USD)</string>
+    <string name="field_match_401k" formatted="false">Emeklilik İşveren Katkısı (%)</string>
+    <string name="field_rsu_grant">4 Yıllık RSU Hibesi (USD)</string>
+    <string name="field_effective_tax" formatted="false">Efektif Vergi Oranı (%)</string>
+    <string name="field_vesting_curve">Hak Ediş Eğrisi</string>
+    <string name="field_one_year_cliff">1 Yıllık RSU Cliff Uygula</string>
+    <string name="action_save_offer">Teklifi Kaydet</string>
+    <string name="action_delete_offer">Teklifi Sil</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">Teklif Mektubu &amp; RSU Ayıklayıcı</string>
+    <string name="extractor_subtitle_pro">Yapıştırılan metinler, PDF\'ler ve görseller için Gemini 2.5 Flash (çevrimdışı yedekli) ile güçlendirilmiştir.</string>
+    <string name="extractor_subtitle_free">Çevrimdışı teklif ayrıştırıcı aktif. PDF ve ekran görüntüsü analizi için Pro\'ya yükseltin.</string>
+    <string name="extractor_input_hint">Teklif e-postasını, maaş özetini veya RSU şartlarını yapıştırın...</string>
+    <string name="action_extract_terms">Şartları Ayıkla</string>
+    <string name="action_pick_pdf_image">PDF / Görsel Seç</string>
+    <string name="extractor_preview_title">Ayıklanan Teklif Önizlemesi</string>
+    <string name="action_add_extracted_offer">Karşılaştırmaya Ekle</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">Karşı Teklif Simülatörü</string>
+    <string name="counter_subtitle">İşe alım uzmanına yanıt vermeden önce pazarlık gücünüzü simüle edin.</string>
+    <string name="counter_target_offer">Karşı Teklif Verilecek Baz Teklif</string>
+    <string name="counter_base_delta">Baz Maaş Artışı: +%1$d%%</string>
+    <string name="counter_rsu_delta">RSU Hibe Artışı: +%1$d%%</string>
+    <string name="counter_signon_delta">Ek İmza Bonusu: +%1$s</string>
+    <string name="counter_new_4y_cola">Öngörülen 4Y COLA Gerçek: %1$s</string>
+    <string name="action_save_counter_offer">Yeni Karşı Teklif Olarak Kaydet</string>
+    
+    <!-- Export & Share Sheet -->
+    <string name="export_title">Matrisi Dışa Aktar &amp; Paylaş</string>
+    <string name="export_png_title">Karşılaştırma PNG Özeti</string>
+    <string name="export_png_desc">Paylaşım için yüksek kontrastlı hisse ve COLA görseli.</string>
+    <string name="export_csv_title">Yıllık CSV Tablosu</string>
+    <string name="export_csv_desc">Excel veya Sheets için formül güvenli 4 yıllık nakit akışı satırları.</string>
+    <string name="export_md_title">Markdown Tazminat Raporu</string>
+    <string name="export_md_desc">Notion, Obsidian veya e-posta için temiz özet tabloları.</string>
+    <string name="export_pdf_title">Yönetici PDF Raporu (Pro)</string>
+    <string name="export_pdf_desc">Yönetim kurulu onaylı 4 yıllık toplam hak ediş ve cliff döküm PDF\'i.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">CompPrism Pro\'yu Kilitsiz Açın</string>
+    <string name="paywall_subtitle">Sınırsız teklif, yapay zeka PDF analizi ve bulut yedekleme ile tam netlikle pazarlık yapın.</string>
+    <string name="paywall_benefit_1">Sınırsız yan yana teklif ve Karşı Teklif Simülatörü</string>
+    <string name="paywall_benefit_2">Gemini 2.5 Flash PDF ve ekran görüntüsü teklif mektubu ayrıştırıcısı</string>
+    <string name="paywall_benefit_3">Yönetici PDF rapor dışa aktarımı ve çoklu cihaz bulut senkronizasyonu</string>
+    <string name="plan_monthly_title">Aylık Pro</string>
+    <string name="plan_yearly_title">Yıllık Pro · En İyi Değer</string>
+    <string name="plan_lifetime_title">Ömür Boyu Erişim</string>
+    <string name="action_continue_purchase">Google Play ile Devam Et</string>
+    <string name="action_restore_purchases">Satın Alımları Geri Yükle</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Terminal Ayarları &amp; Senkronizasyon</string>
+    <string name="settings_appearance_section">Görünüm</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_cloud_section">İsteğe Bağlı Bulut Yedekleme</string>
+    <string name="settings_cloud_signed_out">Yalnızca çevrimdışı mod. Pro tekliflerini yedeklemek için isteğe bağlı olarak giriş yapın.</string>
+    <string name="settings_cloud_signed_in">Giriş yapıldı: %1$s</string>
+    <string name="action_google_signin">Google ile Giriş Yap</string>
+    <string name="action_google_signout">Çıkış Yap</string>
+    <string name="action_sync_now">Teklifleri Şimdi Eşitle</string>
+    <string name="settings_qa_section">QA &amp; Değerlendirme</string>
+    <string name="settings_test_pro_toggle">Pro Önizlemesini Test Et (Çevrimdışı QA)</string>
+    <string name="settings_privacy_note" formatted="false">Temel modelleme, sıfır takip ile %100 cihaz üzerinde çalışır.</string>
+    <string name="action_open_privacy_policy">Gizlilik Politikasını Görüntüle</string>
+</resources>

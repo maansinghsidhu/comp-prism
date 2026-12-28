@@ -1,0 +1,1 @@
+Initial release of CompPrism: 4-year RSU vesting cliff, marginal tax drag, and COLA purchasing-power job offer comparator with interactive sensitivity canvas and share-target extraction.

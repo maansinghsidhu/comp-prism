@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">4年RSU、税收与生活成本调整(COLA)offer终端</string>
+    <string name="widget_name">CompPrism 核心Offer</string>
+    <string name="widget_description">显示您的首选工作offer 4年生活成本调整后净薪酬及第1年RSU断崖。</string>
+    <string name="widget_empty_state">在 CompPrism 中添加 offer 以追踪 4 年生活成本调整后价值。</string>
+    <string name="shortcut_new_offer_short">新建Offer</string>
+    <string name="shortcut_new_offer_long">添加工作Offer</string>
+    <string name="shortcut_extract_offer_short">解析Offer</string>
+    <string name="shortcut_extract_offer_long">提取Offer信函</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">设置与云端同步</string>
+    <string name="cd_export">导出并分享对比</string>
+    <string name="cd_counter_offer">反向报价模拟器</string>
+    <string name="cd_close_sheet">关闭</string>
+    <string name="cd_edit_offer">编辑Offer</string>
+    <string name="cd_inspect_vesting">查看4年归属抽屉</string>
+    <string name="badge_pro_active">PRO</string>
+    <string name="badge_upgrade_pro">升级至Pro</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">告别盲目猜测，精准比较工作Offer</string>
+    <string name="empty_subtitle" formatted="false">同台对比 4 年 RSU 断崖、签字费追回条款、边际税率负担及购买力生活成本调整(COLA)—100% 离线运行。</string>
+    <string name="action_create_first_offer">创建首个Offer</string>
+    <string name="action_load_sample_offers">加载 2 个示例Offer</string>
+    <string name="action_paste_offer_letter">粘贴或扫描Offer信函</string>
+    <string name="action_add_offer">添加Offer</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">领先:</string>
+    <string name="summary_advantage_format">+%1$s 4年COLA优势</string>
+    <string name="summary_single_offer_hint">添加第二个 Offer 以进行并排比较。</string>
+    <string name="matrix_section_title">并排Offer矩阵</string>
+    <string name="matrix_mode_cola">COLA真实净收入</string>
+    <string name="matrix_mode_nominal">名义净收入</string>
+    <string name="matrix_stretch_bonus">冲刺奖金</string>
+    <string name="matrix_row_city_cola">城市 &amp; COLA指数</string>
+    <string name="matrix_row_base_y1">第1年基本工资</string>
+    <string name="matrix_row_target_bonus">年度奖金</string>
+    <string name="matrix_row_rsu_4y">4年RSU授予额</string>
+    <string name="matrix_row_vesting_curve">归属计划曲线</string>
+    <string name="matrix_row_y1_cliff">第1年RSU断崖</string>
+    <string name="matrix_row_signon_relo">签字费 + 搬迁补贴</string>
+    <string name="matrix_row_401k">4年 401(k) 匹配</string>
+    <string name="matrix_row_tax_drag">4年预计税收负担</string>
+    <string name="matrix_row_4y_gross">4年总收入</string>
+    <string name="matrix_row_4y_net">4年净到手收入</string>
+    <string name="matrix_row_4y_cola">4年 COLA 真实购买力</string>
+    <string name="matrix_row_avg_annual">平均每年净收入 / COLA</string>
+    <string name="matrix_inspect_vesting_cta">4年归属抽屉</string>
+    <string name="free_tier_two_offer_note">免费版支持比较 2 个有效 Offer。升级至 Pro 解锁无限列。</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">4年 RSU 断崖 &amp; 股价敏感度</string>
+    <string name="canvas_section_subtitle">拖动股价变动、COLA 或边际税率，压力测试到手薪酬。</string>
+    <string name="canvas_legend_base">基本工资</string>
+    <string name="canvas_legend_bonus">奖金 + 签字费</string>
+    <string name="canvas_legend_rsu">RSU归属</string>
+    <string name="canvas_legend_tax">税收负担</string>
+    <string name="label_stock_multiplier">股价变动: %1$s</string>
+    <string name="label_cola_override">COLA指数覆盖: %1$s</string>
+    <string name="label_cola_default">COLA覆盖: 按Offer独立</string>
+    <string name="label_tax_override">边际税率覆盖: %1$s</string>
+    <string name="label_tax_default">税率覆盖: 按Offer独立</string>
+    <string name="action_reset_sensitivity">重置滑块</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — 4年归属抽屉</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">1年断崖 (第12个月)</string>
+    <string name="drawer_quarterly_badge">季度归属</string>
+    <string name="drawer_clawback_format">签字费追回窗口: %1$d 个月</string>
+    <string name="drawer_year_header">第 %1$d 年</string>
+    <string name="drawer_gross_label">总收入</string>
+    <string name="drawer_tax_label">税收负担</string>
+    <string name="drawer_net_label">现金净额</string>
+    <string name="drawer_cola_label">COLA真实值</string>
+    <string name="drawer_quarter_format">季度%1$d (第%2$d个月): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">新建工作Offer</string>
+    <string name="editor_title_edit">编辑工作Offer</string>
+    <string name="field_company">公司名称</string>
+    <string name="field_role">职位 / 级别</string>
+    <string name="field_city_preset">城市 COLA 预设</string>
+    <string name="field_cola_index">COLA指数 (100 = 美国平均)</string>
+    <string name="field_base_salary">基本工资 (美元/年)</string>
+    <string name="field_base_growth" formatted="false">年度加薪幅度 (%)</string>
+    <string name="field_target_bonus" formatted="false">目标奖金 (%)</string>
+    <string name="field_stretch_bonus" formatted="false">冲刺奖金 (%)</string>
+    <string name="field_sign_on">签字费 (美元)</string>
+    <string name="field_clawback_months">签字费追回期 (月)</string>
+    <string name="field_relocation">搬迁补贴 (美元)</string>
+    <string name="field_match_401k" formatted="false">401(k) 公司匹配 (%)</string>
+    <string name="field_rsu_grant">4年 RSU 授予额 (美元)</string>
+    <string name="field_effective_tax" formatted="false">有效税率 (%)</string>
+    <string name="field_vesting_curve">归属计划曲线</string>
+    <string name="field_one_year_cliff">应用 1 年 RSU 断崖</string>
+    <string name="action_save_offer">保存Offer</string>
+    <string name="action_delete_offer">删除Offer</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">Offer 信函与股权提取器</string>
+    <string name="extractor_subtitle_pro">由 Gemini 2.5 Flash 驱动（含离线回退），支持粘贴文本、PDF 及图片。</string>
+    <string name="extractor_subtitle_free">离线 Offer 解析器已激活。升级至 Pro 以解锁 Gemini 2.5 Flash PDF 及截图解析。</string>
+    <string name="extractor_input_hint">粘贴 Offer 邮件、薪酬摘要或 RSU 条款...</string>
+    <string name="action_extract_terms">提取条款</string>
+    <string name="action_pick_pdf_image">选择 PDF / 图片</string>
+    <string name="extractor_preview_title">提取的 Offer 预览</string>
+    <string name="action_add_extracted_offer">添加至对比</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">反向报价模拟器</string>
+    <string name="counter_subtitle">在回复HR之前模拟谈判筹码。</string>
+    <string name="counter_target_offer">作为基础的 Offer</string>
+    <string name="counter_base_delta">基本工资涨幅: +%1$d%%</string>
+    <string name="counter_rsu_delta">RSU授予涨幅: +%1$d%%</string>
+    <string name="counter_signon_delta">额外签字费: +%1$s</string>
+    <string name="counter_new_4y_cola">预计 4 年 COLA 真实值: %1$s</string>
+    <string name="action_save_counter_offer">保存为新反向报价</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">导出并分享矩阵</string>
+    <string name="export_png_title">对比 PNG 记分卡</string>
+    <string name="export_png_desc">高对比度堆叠股权与 COLA 分享图片。</string>
+    <string name="export_csv_title">按年 CSV 电子表格</string>
+    <string name="export_csv_desc">适用于 Excel 或 Sheets 的公式安全 4 年现金流表格。</string>
+    <string name="export_md_title">Markdown 薪酬简报</string>
+    <string name="export_md_desc">专为 Notion、Obsidian 或邮件准备的整洁摘要表格。</string>
+    <string name="export_pdf_title">高管级 PDF 简报 (Pro)</string>
+    <string name="export_pdf_desc">董事会级别的 4 年总薪酬与断崖明细 PDF。</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">解锁 CompPrism Pro</string>
+    <string name="paywall_subtitle">通过无限 Offer 对比、AI PDF 提取和云端备份，以绝对清晰的视野进行谈判。</string>
+    <string name="paywall_benefit_1">无限并排 Offer 对比及反向报价模拟器</string>
+    <string name="paywall_benefit_2">Gemini 2.5 Flash PDF 及截图 Offer 信函解析器</string>
+    <string name="paywall_benefit_3">高管级 PDF 简报导出及多设备云端同步</string>
+    <string name="plan_monthly_title">月度 Pro</string>
+    <string name="plan_yearly_title">年度 Pro · 超值推荐</string>
+    <string name="plan_lifetime_title">永久买断</string>
+    <string name="action_continue_purchase">通过 Google Play 继续</string>
+    <string name="action_restore_purchases">恢复购买</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">终端设置与同步</string>
+    <string name="settings_appearance_section">外观</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_dynamic_color">Material You 动态取色</string>
+    <string name="settings_cloud_section">可选云端备份</string>
+    <string name="settings_cloud_signed_out">离线纯本地模式。如需备份 Pro Offer，可选择登录。</string>
+    <string name="settings_cloud_signed_in">已登录: %1$s</string>
+    <string name="action_google_signin">使用 Google 账号登录</string>
+    <string name="action_google_signout">登出</string>
+    <string name="action_sync_now">立即同步 Offer</string>
+    <string name="settings_qa_section">QA 与评估</string>
+    <string name="settings_test_pro_toggle">测试 Pro 预览 (离线 QA)</string>
+    <string name="settings_privacy_note" formatted="false">核心建模 100% 在本地设备运行，绝无跟踪。</string>
+    <string name="action_open_privacy_policy">查看隐私政策</string>
+</resources>

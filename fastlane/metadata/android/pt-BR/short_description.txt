@@ -1,0 +1,1 @@
+Comparador de salário e RSU com análise COLA e impostos marginais.

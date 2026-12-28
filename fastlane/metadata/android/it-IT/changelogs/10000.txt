@@ -1,0 +1,3 @@
+• Aggiunta prima localizzazione italiana per CompPrism.
+• Calcoli ottimizzati del cliff RSU e indici di potere d'acquisto COLA aggiornati.
+• Stabilità migliorata per l'analisi offline delle lettere di offerta.

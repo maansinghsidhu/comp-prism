@@ -1,0 +1,9 @@
+CompPrism (`com.northfield.compprism`) è un terminale di compensazione Android ad alta precisione e offline-first per ingegneri, sviluppatori e professionisti. Confronta le offerte di lavoro con totale chiarezza:
+
+• Dashboard di matrice comparativa per stipendio base, bonus, contributi 401(k) e RSU.
+• Canvas interattivo di sensibilità azionaria e cliff RSU a 4 anni.
+• Cassetto dettagliato dei vesting trimestrali con cliff a 1 anno e finestre di clawback.
+• Estrattore di lettere di offerta basato su IA (con Gemini 2.5 Flash e fallback offline).
+• Simulatore di controfferta per pianificare la trattativa con il recruiter.
+• Esportazioni complete: scorecard PNG, fogli di calcolo CSV e briefing PDF esecutivi.
+• 100% locale e privato con backup cloud Firebase opzionale.

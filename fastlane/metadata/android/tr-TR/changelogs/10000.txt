@@ -1,0 +1,3 @@
+• CompPrism için ilk Türkçe yerelleştirme eklendi.
+• Optimize edilmiş RSU cliff hesaplamaları ve güncellenmiş COLA satın alma gücü endeksleri.
+• Çevrimdışı teklif analizi için kararlılık ve performans iyileştirmeleri.

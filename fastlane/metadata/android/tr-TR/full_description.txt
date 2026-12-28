@@ -1,0 +1,9 @@
+CompPrism (`com.northfield.compprism`), yazılımcılar, mühendisler ve profesyoneller için tasarlanmış yüksek hassasiyetli, çevrimdışı öncelikli bir Android tazminat terminalidir. İş tekliflerini yan yana kusursuz şekilde karşılaştırın:
+
+• Baz maaş, bonuslar, emeklilik katkıları ve RSU paketleri için Yan Yana Matris Paneli.
+• İnteraktif 4 yıllık RSU cliff ve hisse senedi duyarlılık tuvali.
+• 1 yıl cliff ve geri ödeme pencerelerine sahip detaylı çeyreklik hak ediş çekmecesi.
+• Yapay zeka destekli teklif mektubu okuyucu (sağlam çevrimdışı mod ile Gemini 2.5 Flash).
+• Pazarlık stratejinizi planlamak için Karşı Teklif Simülatörü.
+• Kapsamlı dışa aktarımlar: PNG özet kartları, CSV tabloları ve yönetici PDF raporları.
+• İsteğe bağlı bulut yedekleme ile %100 yerel ve gizlilik odaklı mimari.
