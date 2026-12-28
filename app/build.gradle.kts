@@ -84,7 +84,7 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
-        freeCompilerArgs.add("-opt-in=androidx.compose.ui.ExperimentalComposeUiApi")
+        freeCompilerArgs = listOf("-opt-in=androidx.compose.ui.ExperimentalComposeUiApi")
     }
 
     buildFeatures {
