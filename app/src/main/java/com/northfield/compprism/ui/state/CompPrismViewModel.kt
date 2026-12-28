@@ -53,6 +53,11 @@ class CompPrismViewModel @JvmOverloads constructor(
 
     init {
         viewModelScope.launch {
+            preferencesRepository.preferencesFlow.collect { prefs ->
+                billingRepository.setTestProOverride(prefs.testProPreview)
+            }
+        }
+        viewModelScope.launch {
             combine(
                 offerRepository.observeOffers(),
                 preferencesRepository.preferencesFlow,
@@ -60,7 +65,6 @@ class CompPrismViewModel @JvmOverloads constructor(
                 cloudSyncRepository.state,
                 scenarioFlow,
             ) { offers, prefs, billing, sync, scenario ->
-                billingRepository.setTestProOverride(prefs.testProPreview)
                 val effectiveBilling = billing.copy(testProOverride = prefs.testProPreview)
                 val isPro = effectiveBilling.isPro
                 val activeOffers = offers.filter { it.isActiveInComparison }

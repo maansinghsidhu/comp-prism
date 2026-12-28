@@ -1,7 +1,7 @@
 # Política de Privacidade — CompPrism
 
 **Desenvolvedor:** Northfield Software LTD (Maani Singh)  
-**Contato:** maanindersinghsidhu@gmail.com  
+**Contato:** support@northfieldsoftware.co.uk  
 **Endereço:** 89 Queens Head Road, Birmingham, UK  
 **Identificador do Pacote:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ Quando você invoca explicitamente a extração por IA em texto colado, arquivos
 Assinaturas e compras vitalícias são processadas exclusivamente pelo Google Play Billing. O CompPrism nunca coleta ou armazena os dados do seu cartão de pagamento.
 
 ## 5. Exclusão de Dados
-Você pode excluir qualquer oferta dentro do aplicativo a qualquer momento, ou sair da conta e limpar o armazenamento do app para apagar todos os dados locais. Para solicitar a exclusão de registros de backup opcionais na nuvem, envie um e-mail para `maanindersinghsidhu@gmail.com`.
+Você pode excluir qualquer oferta dentro do aplicativo a qualquer momento, ou sair da conta e limpar o armazenamento do app para apagar todos os dados locais. Para solicitar a exclusão de registros de backup opcionais na nuvem, envie um e-mail para `support@northfieldsoftware.co.uk`.

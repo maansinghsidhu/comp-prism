@@ -238,6 +238,8 @@ private fun TerminalTopBar(
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Text(
                     text = stringResource(R.string.app_tagline),
@@ -284,6 +286,8 @@ private fun TerminalTopBar(
                             } else {
                                 stringResource(R.string.badge_upgrade_pro)
                             },
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     },
                 )

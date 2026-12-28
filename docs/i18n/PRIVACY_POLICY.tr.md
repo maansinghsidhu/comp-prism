@@ -1,7 +1,7 @@
 # Gizlilik Politikası — CompPrism
 
 **Geliştirici:** Northfield Software LTD (Maani Singh)  
-**İletişim:** maanindersinghsidhu@gmail.com  
+**İletişim:** support@northfieldsoftware.co.uk  
 **Adres:** 89 Queens Head Road, Birmingham, UK  
 **Paket ID:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ Pro kullanıcı olarak yapıştırılan metinler, PDF'ler veya teklif görseller
 Abonelikler ve ömür boyu satın alımlar yalnızca Google Play Faturalandırma üzerinden gerçekleştirilir. CompPrism ödeme kartı detaylarınızı asla toplamaz veya saklamaz.
 
 ## 5. Veri Silme
-Uygulama içindeki herhangi bir teklifi istatistiklerinizden dilediğiniz zaman silebilir veya tüm yerel verileri kaldırmak için oturumu kapatıp uygulama depolama alanını temizleyebilirsiniz. İsteğe bağlı bulut yedekleme kayıtlarının silinmesini talep etmek için `maanindersinghsidhu@gmail.com` adresine e-posta gönderebilirsiniz.
+Uygulama içindeki herhangi bir teklifi istatistiklerinizden dilediğiniz zaman silebilir veya tüm yerel verileri kaldırmak için oturumu kapatıp uygulama depolama alanını temizleyebilirsiniz. İsteğe bağlı bulut yedekleme kayıtlarının silinmesini talep etmek için `support@northfieldsoftware.co.uk` adresine e-posta gönderebilirsiniz.

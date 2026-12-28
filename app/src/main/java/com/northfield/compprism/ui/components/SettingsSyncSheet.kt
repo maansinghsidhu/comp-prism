@@ -208,7 +208,7 @@ fun SettingsSyncSheet(
                         Intent.ACTION_VIEW,
                         Uri.parse(policyUrl),
                     )
-                    context.startActivity(intent)
+                    runCatching { context.startActivity(intent) }
                 },
             ) {
                 Text(stringResource(R.string.action_open_privacy_policy))

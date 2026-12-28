@@ -1,7 +1,7 @@
 # Datenschutzrichtlinie — CompPrism
 
 **Entwickler:** Northfield Software LTD (Maani Singh)  
-**Kontakt:** maanindersinghsidhu@gmail.com  
+**Kontakt:** support@northfieldsoftware.co.uk  
 **Adresse:** 89 Queens Head Road, Birmingham, UK  
 **Paket-ID:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ Wenn Sie als Pro-Nutzer die KI-Extraktion für eingefügten Text, PDFs oder Ange
 Abonnements und lebenslange Käufe werden ausschließlich über Google Play Billing abgewickelt. CompPrism erfasst oder speichert niemals Ihre Zahlungskartendaten.
 
 ## 5. Datenlöschung
-Sie können jedes Angebot jederzeit in der App löschen oder sich abmelden und den App-Speicher löschen, um alle lokalen Daten zu entfernen. Um die Löschung optionaler Cloud-Backup-Datensätze anzufordern, senden Sie eine E-Mail an `maanindersinghsidhu@gmail.com`.
+Sie können jedes Angebot jederzeit in der App löschen oder sich abmelden und den App-Speicher löschen, um alle lokalen Daten zu entfernen. Um die Löschung optionaler Cloud-Backup-Datensätze anzufordern, senden Sie eine E-Mail an `support@northfieldsoftware.co.uk`.

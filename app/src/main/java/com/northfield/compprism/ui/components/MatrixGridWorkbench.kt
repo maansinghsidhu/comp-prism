@@ -387,7 +387,7 @@ fun ExecutiveSummaryBanner(
                     text = subtitle,
                     style = TabularNumeralStyle.copy(
                         fontSize = MaterialTheme.typography.bodyMedium.fontSize,
-                        color = MaterialTheme.colorScheme.secondary,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer,
                     ),
                 )
             }

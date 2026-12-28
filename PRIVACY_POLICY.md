@@ -1,7 +1,7 @@
 # Privacy Policy — CompPrism
 
 **Developer:** Northfield Software LTD (Maani Singh)  
-**Contact:** maanindersinghsidhu@gmail.com  
+**Contact:** support@northfieldsoftware.co.uk  
 **Address:** 89 Queens Head Road, Birmingham, UK  
 **Package ID:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ When you explicitly invoke AI extraction on pasted text, PDFs, or offer images a
 Subscriptions and lifetime purchases are processed exclusively by Google Play Billing. CompPrism never collects or stores your payment card details.
 
 ## 5. Data Deletion
-You can delete any offer inside the app at any time or sign out and clear app storage to erase all local data. To request deletion of optional cloud backup records, email `maanindersinghsidhu@gmail.com`.
+You can delete any offer inside the app at any time or sign out and clear app storage to erase all local data. To request deletion of optional cloud backup records, email `support@northfieldsoftware.co.uk`.

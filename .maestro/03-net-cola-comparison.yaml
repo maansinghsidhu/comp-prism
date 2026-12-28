@@ -1,0 +1,33 @@
+appId: com.northfield.compprism
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "btn_load_samples"
+- tapOn:
+    id: "btn_load_samples"
+- assertVisible:
+    id: "matrix_grid_card"
+- tapOn:
+    id: "btn_toggle_cola_mode"
+- tapOn:
+    id: "btn_toggle_stretch_bonus"
+- takeScreenshot: "03-cola-matrix"
+- tapOn:
+    id: "top_bar_settings"
+- assertVisible:
+    id: "settings_sheet_root"
+- scrollUntilVisible:
+    element:
+      id: "switch_test_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "switch_test_pro_preview"
+- back
+- assertVisible:
+    id: "top_bar_counter_offer"
+- tapOn:
+    id: "top_bar_counter_offer"
+- assertVisible:
+    id: "counter_offer_sheet_root"
+- takeScreenshot: "03-pro-counter-offer"

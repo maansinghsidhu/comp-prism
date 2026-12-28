@@ -1,7 +1,7 @@
 # गोपनीयता नीति — CompPrism
 
 **डेवलपर:** Northfield Software LTD (Maani Singh)  
-**संपर्क:** maanindersinghsidhu@gmail.com  
+**संपर्क:** support@northfieldsoftware.co.uk  
 **पता:** 89 Queens Head Road, Birmingham, UK  
 **पैकेज आईडी:** `com.northfield.compprism`
 
@@ -15,4 +15,4 @@ CompPrism आपके सभी जॉब ऑफ़र, RSU शेड्यू�
 जब Pro उपयोगकर्ता टेक्स्ट, PDF या छवि पर AI निष्कर्षण चलाते हैं, तो केवल संरचित मुआवजा शर्तें निकालने के लिए सामग्री Firebase AI Logic (`gemini-2.5-flash`) को भेजी जाती है।
 
 ## 4. Google Play बिलिंग और डेटा हटाना
-सभी भुगतान Google Play Billing द्वारा संसाधित होते हैं। आप ऐप के भीतर किसी भी ऑफ़र को हटा सकते हैं या क्लाउड बैकअप हटाने के लिए `maanindersinghsidhu@gmail.com` पर ईमेल कर सकते हैं।
+सभी भुगतान Google Play Billing द्वारा संसाधित होते हैं। आप ऐप के भीतर किसी भी ऑफ़र को हटा सकते हैं या क्लाउड बैकअप हटाने के लिए `support@northfieldsoftware.co.uk` पर ईमेल कर सकते हैं।

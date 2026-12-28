@@ -1,7 +1,7 @@
 # プライバシーポリシー — CompPrism
 
 **開発元:** Northfield Software LTD (Maani Singh)  
-**連絡先:** maanindersinghsidhu@gmail.com  
+**連絡先:** support@northfieldsoftware.co.uk  
 **所在地:** 89 Queens Head Road, Birmingham, UK  
 **パッケージID:** `com.northfield.compprism`
 
@@ -15,4 +15,4 @@ CompPrismは、求人オファー、RSUスケジュール、税率設定、ア�
 Proユーザーがテキスト・PDF・画像のAI抽出を実行した場合に限り、構造化データ抽出のためにFirebase AI Logic（`gemini-2.5-flash`）へ送信されます。広告ターゲティングには使用されません。
 
 ## 4. Google Play 課金と削除
-課金処理はGoogle Play Billingのみで行われます。ローカルデータはアプリ内削除またはストレージ消去で削除でき、クラウドデータの削除は `maanindersinghsidhu@gmail.com` までご連絡ください。
+課金処理はGoogle Play Billingのみで行われます。ローカルデータはアプリ内削除またはストレージ消去で削除でき、クラウドデータの削除は `support@northfieldsoftware.co.uk` までご連絡ください。

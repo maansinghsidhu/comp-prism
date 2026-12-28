@@ -158,6 +158,7 @@ private fun RsuStackedChartCanvas(
 ) {
     val gridLineColor = MaterialTheme.colorScheme.outlineVariant
     val labelDotColor = MaterialTheme.colorScheme.secondary
+    val baseBarColor = MaterialTheme.colorScheme.primary
 
     Canvas(
         modifier = Modifier
@@ -175,6 +176,7 @@ private fun RsuStackedChartCanvas(
             projections = projections,
             gridLineColor = gridLineColor,
             labelDotColor = labelDotColor,
+            baseBarColor = baseBarColor,
         )
     }
 }
@@ -183,6 +185,7 @@ private fun DrawScope.drawSensitivityBars(
     projections: List<OfferProjection>,
     gridLineColor: Color,
     labelDotColor: Color,
+    baseBarColor: Color,
 ) {
     val chartBottom = size.height - 24f
     val chartTop = 16f
@@ -216,7 +219,17 @@ private fun DrawScope.drawSensitivityBars(
         visibleOffers.forEachIndexed { offerIdx, proj ->
             val yr = proj.yearlyBreakdowns.getOrNull(yearIdx) ?: return@forEachIndexed
             val x = groupStart + offerIdx * (barWidth + 6f)
-            drawSingleYearBar(yr, x, barWidth, chartTop, chartBottom, chartHeight, maxGross, labelDotColor)
+            drawSingleYearBar(
+                yr = yr,
+                x = x,
+                barWidth = barWidth,
+                chartTop = chartTop,
+                chartBottom = chartBottom,
+                chartHeight = chartHeight,
+                maxGross = maxGross,
+                baseBarColor = baseBarColor,
+                labelDotColor = labelDotColor,
+            )
         }
     }
 }
@@ -229,6 +242,7 @@ private fun DrawScope.drawSingleYearBar(
     chartBottom: Float,
     chartHeight: Float,
     maxGross: Double,
+    baseBarColor: Color,
     labelDotColor: Color,
 ) {
     val baseH = ((yr.baseSalary + yr.match401k) / maxGross).toFloat() * chartHeight
@@ -238,7 +252,7 @@ private fun DrawScope.drawSingleYearBar(
     var cursorY = chartBottom
     if (baseH > 0f) {
         drawRoundRect(
-            color = ChartBaseIndigo,
+            color = baseBarColor,
             topLeft = Offset(x, cursorY - baseH),
             size = Size(barWidth, baseH),
             cornerRadius = CornerRadius(4f, 4f),

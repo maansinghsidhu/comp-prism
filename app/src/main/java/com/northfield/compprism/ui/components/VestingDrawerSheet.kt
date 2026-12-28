@@ -10,13 +10,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
@@ -73,29 +73,19 @@ fun VestingDrawerSheet(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalArrangement = Arrangement.spacedBy(6.dp),
             ) {
-                AssistChip(
-                    onClick = {},
-                    label = {
-                        Text(
-                            text = if (offer.hasOneYearCliff) {
-                                stringResource(R.string.drawer_cliff_badge)
-                            } else {
-                                stringResource(R.string.drawer_quarterly_badge)
-                            },
-                        )
+                DrawerBadgePill(
+                    text = if (offer.hasOneYearCliff) {
+                        stringResource(R.string.drawer_cliff_badge)
+                    } else {
+                        stringResource(R.string.drawer_quarterly_badge)
                     },
                 )
                 if (offer.signOnTotal > 0.0 && offer.signOnClawbackMonths > 0) {
-                    AssistChip(
-                        onClick = {},
-                        label = {
-                            Text(
-                                text = stringResource(
-                                    R.string.drawer_clawback_format,
-                                    offer.signOnClawbackMonths,
-                                ),
-                            )
-                        },
+                    DrawerBadgePill(
+                        text = stringResource(
+                            R.string.drawer_clawback_format,
+                            offer.signOnClawbackMonths,
+                        ),
                     )
                 }
             }
@@ -123,6 +113,7 @@ fun VestingDrawerSheet(
                                 text = stringResource(R.string.drawer_year_header, yr.yearNumber),
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
+                                modifier = Modifier.weight(1f),
                             )
                             val colaLabel = stringResource(R.string.drawer_cola_label)
                             val colaValue = CompFormatters.currency(yr.colaNormalizedPurchasingPower)
@@ -183,6 +174,21 @@ fun VestingDrawerSheet(
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun DrawerBadgePill(text: String) {
+    Surface(
+        shape = RoundedCornerShape(8.dp),
+        color = MaterialTheme.colorScheme.secondaryContainer,
+    ) {
+        Text(
+            text = text,
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.onSecondaryContainer,
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+        )
     }
 }
 

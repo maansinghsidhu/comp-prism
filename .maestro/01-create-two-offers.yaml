@@ -1,0 +1,53 @@
+appId: com.northfield.compprism
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "workbench_root"
+- assertVisible:
+    id: "btn_create_offer"
+- tapOn:
+    id: "btn_create_offer"
+- assertVisible:
+    id: "editor_sheet_root"
+- tapOn:
+    id: "input_company"
+- inputText: "Apex Cloud"
+- tapOn:
+    id: "input_role"
+- inputText: "Staff Android"
+- hideKeyboard
+- tapOn:
+    id: "city_preset_san_francisco"
+- scrollUntilVisible:
+    element:
+      id: "btn_save_offer"
+    direction: DOWN
+- tapOn:
+    id: "btn_save_offer"
+- assertVisible:
+    id: "fab_add_offer"
+- tapOn:
+    id: "fab_add_offer"
+- assertVisible:
+    id: "editor_sheet_root"
+- tapOn:
+    id: "input_company"
+- inputText: "MintPay"
+- tapOn:
+    id: "input_role"
+- inputText: "Principal Mobile"
+- hideKeyboard
+- tapOn:
+    id: "city_preset_austin"
+- scrollUntilVisible:
+    element:
+      id: "btn_save_offer"
+    direction: DOWN
+- tapOn:
+    id: "btn_save_offer"
+- assertVisible:
+    id: "matrix_grid_card"
+- assertVisible: "Apex Cloud"
+- assertVisible: "MintPay"
+- takeScreenshot: "01-two-offers-matrix"
