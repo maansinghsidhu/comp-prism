@@ -25,6 +25,7 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -42,7 +43,52 @@ import com.northfield.compprism.domain.model.ColaPresets
 import com.northfield.compprism.domain.model.JobOffer
 import com.northfield.compprism.domain.model.VestingCurve
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Stable
+private class OfferFormState(private val initial: JobOffer) {
+    var company by mutableStateOf(initial.companyName)
+    var role by mutableStateOf(initial.roleTitle)
+    var cityName by mutableStateOf(initial.cityName)
+    var colaIndexText by mutableStateOf(initial.colaIndex.toInt().toString())
+    var baseSalaryText by mutableStateOf(initial.baseSalary.toLong().toString())
+    var baseGrowthText by mutableStateOf(initial.annualBaseGrowthPct.toString())
+    var bonusPctText by mutableStateOf(initial.targetBonusPct.toString())
+    var stretchBonusPctText by mutableStateOf(initial.stretchBonusPct.toString())
+    var signOnText by mutableStateOf(initial.signOnTotal.toLong().toString())
+    var clawbackMonthsText by mutableStateOf(initial.signOnClawbackMonths.toString())
+    var relocationText by mutableStateOf(initial.relocationBonus.toLong().toString())
+    var match401kText by mutableStateOf(initial.match401kPct.toString())
+    var rsuGrantText by mutableStateOf(initial.rsuTotalGrant.toLong().toString())
+    var taxRateText by mutableStateOf(initial.effectiveTaxRatePct.toString())
+    var selectedCurve by mutableStateOf(initial.vestingCurve)
+    var hasOneYearCliff by mutableStateOf(initial.hasOneYearCliff)
+
+    fun toOffer(): JobOffer = initial.copy(
+        companyName = company,
+        roleTitle = role,
+        cityName = cityName,
+        colaIndex = colaIndexText.toDoubleOrNull()?.coerceIn(50.0, 250.0) ?: initial.colaIndex,
+        baseSalary = baseSalaryText.toDoubleOrNull()?.coerceAtLeast(0.0) ?: initial.baseSalary,
+        annualBaseGrowthPct = baseGrowthText.toDoubleOrNull()?.coerceIn(0.0, 25.0)
+            ?: initial.annualBaseGrowthPct,
+        targetBonusPct = bonusPctText.toDoubleOrNull()?.coerceIn(0.0, 200.0)
+            ?: initial.targetBonusPct,
+        stretchBonusPct = stretchBonusPctText.toDoubleOrNull()?.coerceIn(0.0, 250.0)
+            ?: initial.stretchBonusPct,
+        signOnTotal = signOnText.toDoubleOrNull()?.coerceAtLeast(0.0) ?: initial.signOnTotal,
+        signOnClawbackMonths = clawbackMonthsText.toIntOrNull()?.coerceIn(0, 48)
+            ?: initial.signOnClawbackMonths,
+        relocationBonus = relocationText.toDoubleOrNull()?.coerceAtLeast(0.0)
+            ?: initial.relocationBonus,
+        match401kPct = match401kText.toDoubleOrNull()?.coerceIn(0.0, 25.0) ?: initial.match401kPct,
+        rsuTotalGrant = rsuGrantText.toDoubleOrNull()?.coerceAtLeast(0.0) ?: initial.rsuTotalGrant,
+        vestingCurve = selectedCurve,
+        hasOneYearCliff = hasOneYearCliff,
+        effectiveTaxRatePct = taxRateText.toDoubleOrNull()?.coerceIn(0.0, 65.0)
+            ?: initial.effectiveTaxRatePct,
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun OfferEditorSheet(
     initialOffer: JobOffer,
@@ -52,44 +98,7 @@ fun OfferEditorSheet(
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var company by remember(initialOffer.id) { mutableStateOf(initialOffer.companyName) }
-    var role by remember(initialOffer.id) { mutableStateOf(initialOffer.roleTitle) }
-    var cityName by remember(initialOffer.id) { mutableStateOf(initialOffer.cityName) }
-    var colaIndexText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.colaIndex.toInt().toString())
-    }
-    var baseSalaryText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.baseSalary.toLong().toString())
-    }
-    var baseGrowthText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.annualBaseGrowthPct.toString())
-    }
-    var bonusPctText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.targetBonusPct.toString())
-    }
-    var stretchBonusPctText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.stretchBonusPct.toString())
-    }
-    var signOnText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.signOnTotal.toLong().toString())
-    }
-    var clawbackMonthsText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.signOnClawbackMonths.toString())
-    }
-    var relocationText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.relocationBonus.toLong().toString())
-    }
-    var match401kText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.match401kPct.toString())
-    }
-    var rsuGrantText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.rsuTotalGrant.toLong().toString())
-    }
-    var taxRateText by remember(initialOffer.id) {
-        mutableStateOf(initialOffer.effectiveTaxRatePct.toString())
-    }
-    var selectedCurve by remember(initialOffer.id) { mutableStateOf(initialOffer.vestingCurve) }
-    var hasOneYearCliff by remember(initialOffer.id) { mutableStateOf(initialOffer.hasOneYearCliff) }
+    val form = remember(initialOffer.id) { OfferFormState(initialOffer) }
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -113,253 +122,12 @@ fun OfferEditorSheet(
                 style = MaterialTheme.typography.headlineMedium,
             )
 
-            OutlinedTextField(
-                value = company,
-                onValueChange = { company = it },
-                label = { Text(stringResource(R.string.field_company)) },
-                singleLine = true,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("input_company"),
-            )
-
-            OutlinedTextField(
-                value = role,
-                onValueChange = { role = it },
-                label = { Text(stringResource(R.string.field_role)) },
-                singleLine = true,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("input_role"),
-            )
-
-            Text(
-                text = stringResource(R.string.field_city_preset),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp),
-            ) {
-                ColaPresets.cities.forEach { preset ->
-                    FilterChip(
-                        selected = cityName == preset.cityName,
-                        onClick = {
-                            cityName = preset.cityName
-                            colaIndexText = preset.colaIndex.toInt().toString()
-                            taxRateText = preset.suggestedTaxPct.toString()
-                        },
-                        modifier = Modifier
-                            .heightIn(min = 48.dp)
-                            .testTag("city_preset_${preset.id}"),
-                        label = { Text("${preset.cityName.substringBefore(",")} (${preset.colaIndex.toInt()})") },
-                    )
-                }
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                OutlinedTextField(
-                    value = baseSalaryText,
-                    onValueChange = { baseSalaryText = it },
-                    label = { Text(stringResource(R.string.field_base_salary)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_base_salary"),
-                )
-                OutlinedTextField(
-                    value = bonusPctText,
-                    onValueChange = { bonusPctText = it },
-                    label = { Text(stringResource(R.string.field_target_bonus)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_bonus_pct"),
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                OutlinedTextField(
-                    value = rsuGrantText,
-                    onValueChange = { rsuGrantText = it },
-                    label = { Text(stringResource(R.string.field_rsu_grant)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_rsu_grant"),
-                )
-                OutlinedTextField(
-                    value = signOnText,
-                    onValueChange = { signOnText = it },
-                    label = { Text(stringResource(R.string.field_sign_on)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_sign_on"),
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                OutlinedTextField(
-                    value = taxRateText,
-                    onValueChange = { taxRateText = it },
-                    label = { Text(stringResource(R.string.field_effective_tax)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_tax_rate"),
-                )
-                OutlinedTextField(
-                    value = colaIndexText,
-                    onValueChange = { colaIndexText = it },
-                    label = { Text(stringResource(R.string.field_cola_index)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("input_cola_index"),
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                OutlinedTextField(
-                    value = baseGrowthText,
-                    onValueChange = { baseGrowthText = it },
-                    label = { Text(stringResource(R.string.field_base_growth)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier.weight(1f),
-                )
-                OutlinedTextField(
-                    value = match401kText,
-                    onValueChange = { match401kText = it },
-                    label = { Text(stringResource(R.string.field_match_401k)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier.weight(1f),
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
-                OutlinedTextField(
-                    value = stretchBonusPctText,
-                    onValueChange = { stretchBonusPctText = it },
-                    label = { Text(stringResource(R.string.field_stretch_bonus)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                    singleLine = true,
-                    modifier = Modifier.weight(1f),
-                )
-                OutlinedTextField(
-                    value = clawbackMonthsText,
-                    onValueChange = { clawbackMonthsText = it },
-                    label = { Text(stringResource(R.string.field_clawback_months)) },
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                    singleLine = true,
-                    modifier = Modifier.weight(1f),
-                )
-            }
-
-            OutlinedTextField(
-                value = relocationText,
-                onValueChange = { relocationText = it },
-                label = { Text(stringResource(R.string.field_relocation)) },
-                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                singleLine = true,
-                modifier = Modifier.fillMaxWidth(),
-            )
-
-            Text(
-                text = stringResource(R.string.field_vesting_curve),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp),
-            ) {
-                VestingCurve.entries.forEach { curve ->
-                    FilterChip(
-                        selected = selectedCurve == curve,
-                        onClick = { selectedCurve = curve },
-                        modifier = Modifier
-                            .heightIn(min = 48.dp)
-                            .testTag("curve_${curve.name}"),
-                        label = { Text(curve.codeLabel) },
-                    )
-                }
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    text = stringResource(R.string.field_one_year_cliff),
-                    style = MaterialTheme.typography.bodyLarge,
-                    modifier = Modifier.weight(1f),
-                )
-                Switch(
-                    checked = hasOneYearCliff,
-                    onCheckedChange = { hasOneYearCliff = it },
-                    modifier = Modifier.testTag("switch_one_year_cliff"),
-                )
-            }
+            OfferIdentitySection(form)
+            OfferNumericFieldsSection(form)
+            OfferVestingSection(form)
 
             Button(
-                onClick = {
-                    val offer = initialOffer.copy(
-                        companyName = company,
-                        roleTitle = role,
-                        cityName = cityName,
-                        colaIndex = colaIndexText.toDoubleOrNull()?.coerceIn(50.0, 250.0)
-                            ?: initialOffer.colaIndex,
-                        baseSalary = baseSalaryText.toDoubleOrNull()?.coerceAtLeast(0.0)
-                            ?: initialOffer.baseSalary,
-                        annualBaseGrowthPct = baseGrowthText.toDoubleOrNull()?.coerceIn(0.0, 25.0)
-                            ?: initialOffer.annualBaseGrowthPct,
-                        targetBonusPct = bonusPctText.toDoubleOrNull()?.coerceIn(0.0, 200.0)
-                            ?: initialOffer.targetBonusPct,
-                        stretchBonusPct = stretchBonusPctText.toDoubleOrNull()?.coerceIn(0.0, 250.0)
-                            ?: initialOffer.stretchBonusPct,
-                        signOnTotal = signOnText.toDoubleOrNull()?.coerceAtLeast(0.0)
-                            ?: initialOffer.signOnTotal,
-                        signOnClawbackMonths = clawbackMonthsText.toIntOrNull()?.coerceIn(0, 48)
-                            ?: initialOffer.signOnClawbackMonths,
-                        relocationBonus = relocationText.toDoubleOrNull()?.coerceAtLeast(0.0)
-                            ?: initialOffer.relocationBonus,
-                        match401kPct = match401kText.toDoubleOrNull()?.coerceIn(0.0, 25.0)
-                            ?: initialOffer.match401kPct,
-                        rsuTotalGrant = rsuGrantText.toDoubleOrNull()?.coerceAtLeast(0.0)
-                            ?: initialOffer.rsuTotalGrant,
-                        vestingCurve = selectedCurve,
-                        hasOneYearCliff = hasOneYearCliff,
-                        effectiveTaxRatePct = taxRateText.toDoubleOrNull()?.coerceIn(0.0, 65.0)
-                            ?: initialOffer.effectiveTaxRatePct,
-                    )
-                    onSave(offer)
-                },
+                onClick = { onSave(form.toOffer()) },
                 modifier = Modifier
                     .fillMaxWidth()
                     .heightIn(min = 48.dp)
@@ -384,5 +152,194 @@ fun OfferEditorSheet(
             }
             Spacer(modifier = Modifier.height(16.dp))
         }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun OfferIdentitySection(form: OfferFormState) {
+    OutlinedTextField(
+        value = form.company,
+        onValueChange = { form.company = it },
+        label = { Text(stringResource(R.string.field_company)) },
+        singleLine = true,
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("input_company"),
+    )
+
+    OutlinedTextField(
+        value = form.role,
+        onValueChange = { form.role = it },
+        label = { Text(stringResource(R.string.field_role)) },
+        singleLine = true,
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("input_role"),
+    )
+
+    Text(
+        text = stringResource(R.string.field_city_preset),
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        ColaPresets.cities.forEach { preset ->
+            FilterChip(
+                selected = form.cityName == preset.cityName,
+                onClick = {
+                    form.cityName = preset.cityName
+                    form.colaIndexText = preset.colaIndex.toInt().toString()
+                    form.taxRateText = preset.suggestedTaxPct.toString()
+                },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("city_preset_${preset.id}"),
+                label = {
+                    Text("${preset.cityName.substringBefore(",")} (${preset.colaIndex.toInt()})")
+                },
+            )
+        }
+    }
+}
+
+@Composable
+private fun OfferNumericFieldsSection(form: OfferFormState) {
+    NumericFieldPair(
+        leftValue = form.baseSalaryText,
+        onLeftChange = { form.baseSalaryText = it },
+        leftLabel = stringResource(R.string.field_base_salary),
+        leftTag = "input_base_salary",
+        rightValue = form.bonusPctText,
+        onRightChange = { form.bonusPctText = it },
+        rightLabel = stringResource(R.string.field_target_bonus),
+        rightTag = "input_bonus_pct",
+    )
+    NumericFieldPair(
+        leftValue = form.rsuGrantText,
+        onLeftChange = { form.rsuGrantText = it },
+        leftLabel = stringResource(R.string.field_rsu_grant),
+        leftTag = "input_rsu_grant",
+        rightValue = form.signOnText,
+        onRightChange = { form.signOnText = it },
+        rightLabel = stringResource(R.string.field_sign_on),
+        rightTag = "input_sign_on",
+    )
+    NumericFieldPair(
+        leftValue = form.taxRateText,
+        onLeftChange = { form.taxRateText = it },
+        leftLabel = stringResource(R.string.field_effective_tax),
+        leftTag = "input_tax_rate",
+        rightValue = form.colaIndexText,
+        onRightChange = { form.colaIndexText = it },
+        rightLabel = stringResource(R.string.field_cola_index),
+        rightTag = "input_cola_index",
+    )
+    NumericFieldPair(
+        leftValue = form.baseGrowthText,
+        onLeftChange = { form.baseGrowthText = it },
+        leftLabel = stringResource(R.string.field_base_growth),
+        leftTag = null,
+        rightValue = form.match401kText,
+        onRightChange = { form.match401kText = it },
+        rightLabel = stringResource(R.string.field_match_401k),
+        rightTag = null,
+    )
+    NumericFieldPair(
+        leftValue = form.stretchBonusPctText,
+        onLeftChange = { form.stretchBonusPctText = it },
+        leftLabel = stringResource(R.string.field_stretch_bonus),
+        leftTag = null,
+        rightValue = form.clawbackMonthsText,
+        onRightChange = { form.clawbackMonthsText = it },
+        rightLabel = stringResource(R.string.field_clawback_months),
+        rightTag = null,
+    )
+    OutlinedTextField(
+        value = form.relocationText,
+        onValueChange = { form.relocationText = it },
+        label = { Text(stringResource(R.string.field_relocation)) },
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+        singleLine = true,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}
+
+@Composable
+private fun NumericFieldPair(
+    leftValue: String,
+    onLeftChange: (String) -> Unit,
+    leftLabel: String,
+    leftTag: String?,
+    rightValue: String,
+    onRightChange: (String) -> Unit,
+    rightLabel: String,
+    rightTag: String?,
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        OutlinedTextField(
+            value = leftValue,
+            onValueChange = onLeftChange,
+            label = { Text(leftLabel) },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+            singleLine = true,
+            modifier = if (leftTag != null) Modifier.weight(1f).testTag(leftTag) else Modifier.weight(1f),
+        )
+        OutlinedTextField(
+            value = rightValue,
+            onValueChange = onRightChange,
+            label = { Text(rightLabel) },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+            singleLine = true,
+            modifier = if (rightTag != null) Modifier.weight(1f).testTag(rightTag) else Modifier.weight(1f),
+        )
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun OfferVestingSection(form: OfferFormState) {
+    Text(
+        text = stringResource(R.string.field_vesting_curve),
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        VestingCurve.entries.forEach { curve ->
+            FilterChip(
+                selected = form.selectedCurve == curve,
+                onClick = { form.selectedCurve = curve },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("curve_${curve.name}"),
+                label = { Text(curve.codeLabel) },
+            )
+        }
+    }
+
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            text = stringResource(R.string.field_one_year_cliff),
+            style = MaterialTheme.typography.bodyLarge,
+            modifier = Modifier.weight(1f),
+        )
+        Switch(
+            checked = form.hasOneYearCliff,
+            onCheckedChange = { form.hasOneYearCliff = it },
+            modifier = Modifier.testTag("switch_one_year_cliff"),
+        )
     }
 }

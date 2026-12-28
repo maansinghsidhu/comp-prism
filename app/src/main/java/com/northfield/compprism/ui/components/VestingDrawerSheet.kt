@@ -124,8 +124,10 @@ fun VestingDrawerSheet(
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                             )
+                            val colaLabel = stringResource(R.string.drawer_cola_label)
+                            val colaValue = CompFormatters.currency(yr.colaNormalizedPurchasingPower)
                             Text(
-                                text = "${stringResource(R.string.drawer_cola_label)}: ${CompFormatters.currency(yr.colaNormalizedPurchasingPower)}",
+                                text = "$colaLabel: $colaValue",
                                 style = TabularNumeralStyle.copy(
                                     fontSize = MaterialTheme.typography.titleMedium.fontSize,
                                     color = MaterialTheme.colorScheme.secondary,
@@ -137,9 +139,18 @@ fun VestingDrawerSheet(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.SpaceBetween,
                         ) {
-                            YearMetricPill(stringResource(R.string.drawer_gross_label), CompFormatters.currency(yr.grossTotalComp))
-                            YearMetricPill(stringResource(R.string.drawer_tax_label), "-${CompFormatters.currency(yr.estimatedTaxDrag)}")
-                            YearMetricPill(stringResource(R.string.drawer_net_label), CompFormatters.currency(yr.netTakeHome))
+                            YearMetricPill(
+                                label = stringResource(R.string.drawer_gross_label),
+                                value = CompFormatters.currency(yr.grossTotalComp),
+                            )
+                            YearMetricPill(
+                                label = stringResource(R.string.drawer_tax_label),
+                                value = "-${CompFormatters.currency(yr.estimatedTaxDrag)}",
+                            )
+                            YearMetricPill(
+                                label = stringResource(R.string.drawer_net_label),
+                                value = CompFormatters.currency(yr.netTakeHome),
+                            )
                         }
 
                         HorizontalDivider()

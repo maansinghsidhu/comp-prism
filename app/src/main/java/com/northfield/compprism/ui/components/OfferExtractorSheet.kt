@@ -160,8 +160,12 @@ fun OfferExtractorSheet(
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
+                        val baseLbl = stringResource(R.string.matrix_row_base_y1)
+                        val rsuLbl = stringResource(R.string.matrix_row_rsu_4y)
+                        val baseAmt = CompFormatters.currency(extractedDraft.baseSalary)
+                        val rsuAmt = CompFormatters.currency(extractedDraft.rsuTotalGrant)
                         Text(
-                            text = "${stringResource(R.string.matrix_row_base_y1)}: ${CompFormatters.currency(extractedDraft.baseSalary)} · ${stringResource(R.string.matrix_row_rsu_4y)}: ${CompFormatters.currency(extractedDraft.rsuTotalGrant)}",
+                            text = "$baseLbl: $baseAmt · $rsuLbl: $rsuAmt",
                             style = TabularNumeralStyle.copy(
                                 fontSize = MaterialTheme.typography.bodyMedium.fontSize,
                                 color = MaterialTheme.colorScheme.secondary,

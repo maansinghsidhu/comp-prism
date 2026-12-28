@@ -261,37 +261,44 @@ class BillingRepository(context: Context) {
         var activePurchased = false
         var pendingFound = false
 
-        for (purchase in purchases) {
-            val matchesPro = purchase.products.any { it in proIds }
-            if (!matchesPro) continue
-
-            when (purchase.purchaseState) {
-                Purchase.PurchaseState.PURCHASED -> {
-                    activePurchased = true
-                    if (!purchase.isAcknowledged) {
-                        acknowledgePurchase(purchase.purchaseToken)
-                    }
-                }
-                Purchase.PurchaseState.PENDING -> {
-                    pendingFound = true
-                }
-                else -> Unit
+        purchases.filter { purchase -> purchase.products.any { it in proIds } }
+            .forEach { purchase ->
+                val (isPurchased, isPending) = processProPurchase(purchase)
+                if (isPurchased) activePurchased = true
+                if (isPending) pendingFound = true
             }
-        }
 
+        val msg = resolvePurchaseMessage(activePurchased, pendingFound, reportEmpty)
         _state.update { current ->
-            val msg = when {
-                pendingFound && !activePurchased -> "Purchase is pending confirmation."
-                reportEmpty && !activePurchased -> "No active Play purchases found."
-                reportEmpty && activePurchased -> "Pro entitlement restored."
-                else -> current.statusMessage
-            }
             current.copy(
                 hasActiveStorePurchase = activePurchased,
                 isPendingPurchase = pendingFound,
-                statusMessage = msg,
+                statusMessage = msg ?: current.statusMessage,
             )
         }
+    }
+
+    private fun processProPurchase(purchase: Purchase): Pair<Boolean, Boolean> =
+        when (purchase.purchaseState) {
+            Purchase.PurchaseState.PURCHASED -> {
+                if (!purchase.isAcknowledged) {
+                    acknowledgePurchase(purchase.purchaseToken)
+                }
+                true to false
+            }
+            Purchase.PurchaseState.PENDING -> false to true
+            else -> false to false
+        }
+
+    private fun resolvePurchaseMessage(
+        activePurchased: Boolean,
+        pendingFound: Boolean,
+        reportEmpty: Boolean,
+    ): String? = when {
+        pendingFound && !activePurchased -> "Purchase is pending confirmation."
+        reportEmpty && !activePurchased -> "No active Play purchases found."
+        reportEmpty && activePurchased -> "Pro entitlement restored."
+        else -> null
     }
 
     private fun acknowledgePurchase(purchaseToken: String) {

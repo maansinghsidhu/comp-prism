@@ -202,9 +202,11 @@ fun SettingsSyncSheet(
             )
             TextButton(
                 onClick = {
+                    val policyUrl =
+                        "https://maansinghsidhu.github.io/northfield-software-ltd/privacy-policy.html#comp-prism"
                     val intent = Intent(
                         Intent.ACTION_VIEW,
-                        Uri.parse("https://maansinghsidhu.github.io/northfield-software-ltd/privacy-policy.html#comp-prism"),
+                        Uri.parse(policyUrl),
                     )
                     context.startActivity(intent)
                 },

@@ -16,7 +16,9 @@ object CompFormatters {
         val absVal = kotlin.math.abs(amount)
         val sign = if (amount < 0) "-" else ""
         return when {
-            absVal >= 1_000_000.0 -> "$sign$${String.format(Locale.US, "%.2fM", absVal / 1_000_000.0)}"
+            absVal >= 1_000_000.0 -> {
+                "$sign$${String.format(Locale.US, "%.2fM", absVal / 1_000_000.0)}"
+            }
             absVal >= 1_000.0 -> "$sign$${(absVal / 1_000.0).roundToInt()}k"
             else -> currency(amount)
         }
@@ -24,8 +26,8 @@ object CompFormatters {
 
     fun stockDeltaLabel(multiplier: Double): String {
         val pct = ((multiplier - 1.0) * 100.0).roundToInt()
-        return if (pct >= 0) "+$pct% (${String.format(Locale.US, "%.2fx", multiplier)})"
-        else "$pct% (${String.format(Locale.US, "%.2fx", multiplier)})"
+        val factor = String.format(Locale.US, "%.2fx", multiplier)
+        return if (pct >= 0) "+$pct% ($factor)" else "$pct% ($factor)"
     }
 
     fun percent(value: Double): String = "${String.format(Locale.US, "%.1f", value)}%"

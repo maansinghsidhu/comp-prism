@@ -28,10 +28,9 @@ android {
     }
 
     val keystorePropsFile = rootProject.file("keystore.properties")
-    val keystoreProps = Properties().apply {
-        if (keystorePropsFile.exists()) {
-            keystorePropsFile.inputStream().use { load(it) }
-        }
+    val keystoreProps = Properties()
+    if (keystorePropsFile.exists()) {
+        keystorePropsFile.inputStream().use { keystoreProps.load(it) }
     }
 
     signingConfigs {
@@ -85,6 +84,9 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
+        freeCompilerArgs += listOf(
+            "-opt-in=androidx.compose.ui.ExperimentalComposeUiApi",
+        )
     }
 
     buildFeatures {
@@ -113,10 +115,12 @@ android {
     lint {
         checkReleaseBuilds = false
         abortOnError = true
-        disable += setOf(
-            "GradleDependency",
-            "NewerVersionAvailable",
-            "AndroidGradlePluginVersion",
+        disable.addAll(
+            listOf(
+                "GradleDependency",
+                "NewerVersionAvailable",
+                "AndroidGradlePluginVersion",
+            ),
         )
     }
 }

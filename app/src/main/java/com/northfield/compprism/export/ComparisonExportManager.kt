@@ -122,8 +122,10 @@ object ComparisonExportManager {
 
             val title = "${proj.offer.companyName} — ${proj.offer.roleTitle}"
             canvas.drawText(title, 96f, y + 54f, headerPaint.apply { textSize = 30f })
+            val colaStr = proj.offer.colaIndex.toInt().toString()
+            val taxStr = proj.offer.effectiveTaxRatePct.toInt().toString()
             canvas.drawText(
-                "${proj.offer.cityName} (COLA ${proj.offer.colaIndex.toInt()}) · Tax ${proj.offer.effectiveTaxRatePct.toInt()}%",
+                "${proj.offer.cityName} (COLA $colaStr) · Tax $taxStr%",
                 96f,
                 y + 92f,
                 subPaint.apply { textSize = 22f },
@@ -178,16 +180,24 @@ object ComparisonExportManager {
                 titlePaint.apply { textSize = 13f },
             )
             y += 18f
+            val grossText = fmt.format(proj.fourYearGrossTotal)
+            val netText = fmt.format(proj.fourYearNetTotal)
+            val colaText = fmt.format(proj.fourYearColaNormalizedTotal)
             canvas.drawText(
-                "4Y Gross: ${fmt.format(proj.fourYearGrossTotal)} | 4Y Net: ${fmt.format(proj.fourYearNetTotal)} | 4Y COLA Real: ${fmt.format(proj.fourYearColaNormalizedTotal)}",
+                "4Y Gross: $grossText | 4Y Net: $netText | 4Y COLA Real: $colaText",
                 40f,
                 y,
                 monoPaint,
             )
             y += 16f
             for (yr in proj.yearlyBreakdowns) {
+                val baseTxt = fmt.format(yr.baseSalary)
+                val bonusTxt = fmt.format(yr.bonusAmount)
+                val rsuTxt = fmt.format(yr.rsuVestedAmount)
+                val taxTxt = fmt.format(yr.estimatedTaxDrag)
+                val colaYrTxt = fmt.format(yr.colaNormalizedPurchasingPower)
                 canvas.drawText(
-                    "  Y${yr.yearNumber}: Base ${fmt.format(yr.baseSalary)}  Bonus ${fmt.format(yr.bonusAmount)}  RSU ${fmt.format(yr.rsuVestedAmount)}  Tax -${fmt.format(yr.estimatedTaxDrag)}  COLA ${fmt.format(yr.colaNormalizedPurchasingPower)}",
+                    "  Y${yr.yearNumber}: Base $baseTxt  Bonus $bonusTxt  RSU $rsuTxt  Tax -$taxTxt  COLA $colaYrTxt",
                     40f,
                     y,
                     monoPaint,
