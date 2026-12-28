@@ -129,7 +129,8 @@ fun CompPrismWorkbenchScreen(
                 LazyColumn(
                     modifier = Modifier
                         .fillMaxSize()
-                        .padding(innerPadding),
+                        .padding(innerPadding)
+                        .testTag("workbench_list"),
                     contentPadding = PaddingValues(
                         start = 16.dp,
                         end = 16.dp,

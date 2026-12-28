@@ -5,7 +5,8 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -23,8 +24,10 @@ import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
+@Config(qualifiers = "w411dp-h915dp-xxhdpi")
 class CompPrismUiTest {
 
     @get:Rule
@@ -118,8 +121,8 @@ class CompPrismUiTest {
         }
 
         composeRule.onNodeWithTag("matrix_grid_card").assertIsDisplayed()
+        composeRule.onNodeWithTag("workbench_list").performTouchInput { swipeUp() }
         composeRule.onNodeWithTag("btn_inspect_vesting_0")
-            .performScrollTo()
             .assertIsDisplayed()
             .performClick()
         assertEquals("a", inspectedId)
