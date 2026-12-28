@@ -18,9 +18,9 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.CompareArrows
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.AutoAwesome
-import androidx.compose.material.icons.outlined.CompareArrows
 import androidx.compose.material.icons.outlined.FileUpload
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material3.AssistChip
@@ -257,7 +257,7 @@ private fun TerminalTopBar(
                         modifier = Modifier.testTag("top_bar_counter_offer"),
                     ) {
                         Icon(
-                            imageVector = Icons.Outlined.CompareArrows,
+                            imageVector = Icons.AutoMirrored.Outlined.CompareArrows,
                             contentDescription = stringResource(R.string.cd_counter_offer),
                         )
                     }

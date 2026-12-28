@@ -5,6 +5,7 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -117,7 +118,10 @@ class CompPrismUiTest {
         }
 
         composeRule.onNodeWithTag("matrix_grid_card").assertIsDisplayed()
-        composeRule.onNodeWithTag("btn_inspect_vesting_0").assertIsDisplayed().performClick()
+        composeRule.onNodeWithTag("btn_inspect_vesting_0")
+            .performScrollTo()
+            .assertIsDisplayed()
+            .performClick()
         assertEquals("a", inspectedId)
     }
 
