@@ -22,8 +22,10 @@ appId: com.northfield.compprism
 - back
 - scrollUntilVisible:
     element:
-      id: "rsu_sensitivity_canvas"
+      id: "slider_stock_multiplier"
     direction: DOWN
+- assertVisible:
+    id: "rsu_sensitivity_canvas"
 - assertVisible:
     id: "slider_stock_multiplier"
 - swipe:
