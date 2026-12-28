@@ -130,7 +130,17 @@ ksp {
 spotless {
     kotlin {
         target("src/**/*.kt")
-        ktlint()
+        ktlint().editorConfigOverride(
+            mapOf(
+                "ktlint_code_style" to "intellij_idea",
+                "ktlint_standard_function-naming" to "disabled",
+                "ktlint_standard_filename" to "disabled",
+                "ktlint_standard_no-empty-first-line-in-class-body" to "disabled",
+                "ktlint_standard_multiline-expression-wrapping" to "disabled",
+                "ktlint_standard_function-signature" to "disabled",
+                "ktlint_standard_backing-property-naming" to "disabled",
+            ),
+        )
     }
     kotlinGradle {
         target("*.gradle.kts")

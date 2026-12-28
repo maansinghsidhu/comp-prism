@@ -19,7 +19,7 @@ object FirebaseAvailability {
         if (!isInitialized(context)) return null
         return runCatching {
             FirebaseAuth.getInstance().apply {
-                tenantId = BuildConfig.FIREBASE_TENANT_ID
+                setTenantId(BuildConfig.FIREBASE_TENANT_ID)
             }
         }.getOrNull()
     }
