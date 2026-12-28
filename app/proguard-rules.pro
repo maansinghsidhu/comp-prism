@@ -16,6 +16,13 @@
 -keepclasseswithmembers class com.northfield.compprism.domain.model.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
+-keep,includedescriptorclasses class com.northfield.compprism.data.remote.**$$serializer { *; }
+-keepclassmembers class com.northfield.compprism.data.remote.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.northfield.compprism.data.remote.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
 
 # Room Entities & Database
 -keep class * extends androidx.room.RoomDatabase

@@ -1,7 +1,7 @@
 # Kebijakan Privasi — CompPrism
 
 **Pengembang:** Northfield Software LTD (Maani Singh)  
-**Kontak:** maanindersinghsidhu@gmail.com  
+**Kontak:** support@northfieldsoftware.co.uk  
 **Alamat:** 89 Queens Head Road, Birmingham, UK  
 **ID Paket:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ Saat Anda secara eksplisit memanggil ekstraksi AI pada teks yang ditempel, PDF, 
 Langganan dan pembelian seumur hidup diproses secara eksklusif oleh Google Play Billing. CompPrism tidak pernah mengumpulkan atau menyimpan detail kartu pembayaran Anda.
 
 ## 5. Penghapusan Data
-Anda dapat menghapus penawaran apa pun di dalam aplikasi kapan saja atau keluar dan menghapus penyimpanan aplikasi untuk menghapus semua data lokal. Untuk meminta penghapusan catatan cadangan cloud opsional, kirim email ke `maanindersinghsidhu@gmail.com`.
+Anda dapat menghapus penawaran apa pun di dalam aplikasi kapan saja atau keluar dan menghapus penyimpanan aplikasi untuk menghapus semua data lokal. Untuk meminta penghapusan catatan cadangan cloud opsional, kirim email ke `support@northfieldsoftware.co.uk`.

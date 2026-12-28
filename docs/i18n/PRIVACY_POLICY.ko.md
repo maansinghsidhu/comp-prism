@@ -1,7 +1,7 @@
 # 개인정보 처리방침 — CompPrism
 
 **개발사:** Northfield Software LTD (Maani Singh)  
-**연락처:** maanindersinghsidhu@gmail.com  
+**연락처:** support@northfieldsoftware.co.uk  
 **주소:** 89 Queens Head Road, Birmingham, UK  
 **패키지 ID:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ Pro 사용자로서 붙여넣은 텍스트, PDF 또는 오퍼 이미지에 대�
 구독 및 평생 구매는 Google Play 결제를 통해서만 처리됩니다. CompPrism은 결제 카드 정보를 수집하거나 저장하지 않습니다.
 
 ## 5. 데이터 삭제
-앱 내에서 언제든지 오퍼를 삭제하거나 로그아웃하고 앱 스토리지를 지워 모든 로컬 데이터를 지울 수 있습니다. 선택적 클라우드 백업 레코드 삭제를 요청하려면 `maanindersinghsidhu@gmail.com`으로 이메일을 보내주세요.
+앱 내에서 언제든지 오퍼를 삭제하거나 로그아웃하고 앱 스토리지를 지워 모든 로컬 데이터를 지울 수 있습니다. 선택적 클라우드 백업 레코드 삭제를 요청하려면 `support@northfieldsoftware.co.uk`으로 이메일을 보내주세요.

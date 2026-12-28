@@ -1,0 +1,33 @@
+appId: com.northfield.compprism
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "btn_load_samples"
+- tapOn:
+    id: "btn_load_samples"
+- assertVisible:
+    id: "matrix_grid_card"
+- scrollUntilVisible:
+    element:
+      id: "btn_inspect_vesting_0"
+    direction: DOWN
+- tapOn:
+    id: "btn_inspect_vesting_0"
+- assertVisible:
+    id: "vesting_drawer_root"
+- assertVisible:
+    id: "vesting_year_card_1"
+- takeScreenshot: "02-vesting-drawer"
+- back
+- scrollUntilVisible:
+    element:
+      id: "rsu_sensitivity_canvas"
+    direction: DOWN
+- assertVisible:
+    id: "slider_stock_multiplier"
+- swipe:
+    start: "30%, 75%"
+    end: "75%, 75%"
+    duration: 400
+- takeScreenshot: "02-rsu-cliff-sensitivity"

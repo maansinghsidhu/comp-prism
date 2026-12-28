@@ -1,7 +1,7 @@
 # 隐私政策 — CompPrism
 
 **开发者:** Northfield Software LTD (Maani Singh)  
-**联系邮箱:** maanindersinghsidhu@gmail.com  
+**联系邮箱:** support@northfieldsoftware.co.uk  
 **注册地址:** 89 Queens Head Road, Birmingham, UK  
 **软件包名:** `com.northfield.compprism`
 
@@ -18,4 +18,4 @@ CompPrism 使用 Android Room 和 DataStore 将您的工作 Offer、RSU 计划�
 订阅和永久买断均由 Google Play 计费系统独家处理。CompPrism 从不收集或存储您的支付卡详细信息。
 
 ## 5. 数据删除
-您随时可以在应用内删除任何 Offer，或通过登出并清除应用存储来擦除所有本地数据。如需请求删除可选的云端备份记录，请发送邮件至 `maanindersinghsidhu@gmail.com`。
+您随时可以在应用内删除任何 Offer，或通过登出并清除应用存储来擦除所有本地数据。如需请求删除可选的云端备份记录，请发送邮件至 `support@northfieldsoftware.co.uk`。
