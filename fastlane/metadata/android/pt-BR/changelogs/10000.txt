@@ -1,0 +1,1 @@
+Versão inicial do CompPrism: comparador de propostas de emprego com penhasco RSU de 4 anos, carga tributária marginal e poder de compra COLA, com tela de sensibilidade interativa e extrator de ofertas compartilhado.

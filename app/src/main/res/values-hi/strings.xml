@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">4-वर्षीय RSU, कर और COLA प्रस्ताव टर्मिनल</string>
+    <string name="widget_name">CompPrism शीर्ष प्रस्ताव</string>
+    <string name="widget_description">आपके अग्रणी जॉब ऑफ़र का 4-वर्षीय COLA शुद्ध मुआवजा और वर्ष 1 RSU क्लिफ दिखाता है।</string>
+    <string name="widget_empty_state">4Y COLA मूल्य ट्रैक करने के लिए CompPrism में ऑफ़र जोड़ें।</string>
+    <string name="shortcut_new_offer_short">नया प्रस्ताव</string>
+    <string name="shortcut_new_offer_long">जॉब ऑफ़र जोड़ें</string>
+    <string name="shortcut_extract_offer_short">ऑफ़र पार्स करें</string>
+    <string name="shortcut_extract_offer_long">ऑफ़र लेटर निकालें</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">सेटिंग्स और क्लाउड सिंक</string>
+    <string name="cd_export">तुलना निर्यात और साझा करें</string>
+    <string name="cd_counter_offer">प्रति-प्रस्ताव सिम्युलेटर</string>
+    <string name="cd_close_sheet">बंद करें</string>
+    <string name="cd_edit_offer">प्रस्ताव संपादित करें</string>
+    <string name="cd_inspect_vesting">4-वर्षीय वेस्टिंग ड्रॉवर का निरीक्षण करें</string>
+    <string name="badge_pro_active">प्रो</string>
+    <string name="badge_upgrade_pro">प्रो में अपग्रेड करें</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">बिना किसी अनुमान के जॉब ऑफ़र की तुलना करें</string>
+    <string name="empty_subtitle" formatted="false">4-वर्षीय RSU क्लिफ, साइन-ऑन क्लॉबैक, सीमांत कर ड्रैग, और क्रय-शक्ति COLA पक्ष-दर-पक्ष मॉडल करें—100% ऑफ़लाइन।</string>
+    <string name="action_create_first_offer">पहला प्रस्ताव बनाएं</string>
+    <string name="action_load_sample_offers">2 नमूना प्रस्ताव लोड करें</string>
+    <string name="action_paste_offer_letter">ऑफ़र लेटर पेस्ट या स्कैन करें</string>
+    <string name="action_add_offer">प्रस्ताव जोड़ें</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">अग्रणी:</string>
+    <string name="summary_advantage_format">+%1$s 4Y COLA लाभ</string>
+    <string name="summary_single_offer_hint">पक्ष-दर-पक्ष तुलना करने के लिए दूसरा प्रस्ताव जोड़ें।</string>
+    <string name="matrix_section_title">पक्ष-दर-पक्ष प्रस्ताव मैट्रिक्स</string>
+    <string name="matrix_mode_cola">COLA वास्तविक शुद्ध</string>
+    <string name="matrix_mode_nominal">नाममात्र शुद्ध</string>
+    <string name="matrix_stretch_bonus">स्ट्रेच बोनस</string>
+    <string name="matrix_row_city_cola">शहर और COLA सूचकांक</string>
+    <string name="matrix_row_base_y1">वर्ष 1 मूल वेतन</string>
+    <string name="matrix_row_target_bonus">वार्षिक बोनस</string>
+    <string name="matrix_row_rsu_4y">4Y RSU अनुदान</string>
+    <string name="matrix_row_vesting_curve">वेस्टिंग शेड्यूल</string>
+    <string name="matrix_row_y1_cliff">Y1 RSU क्लिफ</string>
+    <string name="matrix_row_signon_relo">साइन-ऑन + स्थानांतरण</string>
+    <string name="matrix_row_401k">4Y 401(k) मिलान</string>
+    <string name="matrix_row_tax_drag">4Y अनुमानित कर ड्रैग</string>
+    <string name="matrix_row_4y_gross">4Y सकल कुल</string>
+    <string name="matrix_row_4y_net">4Y शुद्ध घर ले जाने योग्य</string>
+    <string name="matrix_row_4y_cola">4Y COLA वास्तविक शक्ति</string>
+    <string name="matrix_row_avg_annual">औसत वार्षिक शुद्ध/COLA</string>
+    <string name="matrix_inspect_vesting_cta">4Y वेस्टिंग ड्रॉवर</string>
+    <string name="free_tier_two_offer_note">निःशुल्क टियर 2 सक्रिय प्रस्तावों की तुलना करता है। असीमित कॉलम के लिए प्रो में अपग्रेड करें।</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">4-वर्षीय RSU क्लिफ और स्टॉक संवेदनशीलता</string>
+    <string name="canvas_section_subtitle">घर ले जाने वाले वेतन का तनाव परीक्षण करने के लिए स्टॉक चाल, COLA, या सीमांत कर दर खींचें।</string>
+    <string name="canvas_legend_base">मूल वेतन</string>
+    <string name="canvas_legend_bonus">बोनस + साइन-ऑन</string>
+    <string name="canvas_legend_rsu">RSU वेस्ट</string>
+    <string name="canvas_legend_tax">कर ड्रैग</string>
+    <string name="label_stock_multiplier">स्टॉक मूल्य चाल: %1$s</string>
+    <string name="label_cola_override">COLA सूचकांक ओवरराइड: %1$s</string>
+    <string name="label_cola_default">COLA ओवरराइड: प्रति-प्रस्ताव</string>
+    <string name="label_tax_override">सीमांत कर ओवरराइड: %1$s</string>
+    <string name="label_tax_default">कर ओवरराइड: प्रति-प्रस्ताव</string>
+    <string name="action_reset_sensitivity">स्लाइडर रीसेट करें</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — 4-वर्षीय वेस्टिंग ड्रॉवर</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">1-वर्ष क्लिफ (M12)</string>
+    <string name="drawer_quarterly_badge">त्रैमासिक वेस्ट</string>
+    <string name="drawer_clawback_format">साइन-ऑन क्लॉबैक विंडो: %1$d महीने</string>
+    <string name="drawer_year_header">वर्ष %1$d</string>
+    <string name="drawer_gross_label">सकल</string>
+    <string name="drawer_tax_label">कर ड्रैग</string>
+    <string name="drawer_net_label">शुद्ध नकद</string>
+    <string name="drawer_cola_label">COLA वास्तविक</string>
+    <string name="drawer_quarter_format">Q%1$d (M%2$d): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">नया जॉब ऑफ़र</string>
+    <string name="editor_title_edit">जॉब ऑफ़र संपादित करें</string>
+    <string name="field_company">कंपनी का नाम</string>
+    <string name="field_role">भूमिका / स्तर</string>
+    <string name="field_city_preset">शहर COLA प्रीसेट</string>
+    <string name="field_cola_index">COLA सूचकांक (100 = US औसत)</string>
+    <string name="field_base_salary">मूल वेतन (USD/वर्ष)</string>
+    <string name="field_base_growth" formatted="false">वार्षिक मेरिट वृद्धि (%)</string>
+    <string name="field_target_bonus" formatted="false">लक्ष्य बोनस (%)</string>
+    <string name="field_stretch_bonus" formatted="false">स्ट्रेच बोनस (%)</string>
+    <string name="field_sign_on">साइन-ऑन बोनस (USD)</string>
+    <string name="field_clawback_months">साइन-ऑन क्लॉबैक (महीने)</string>
+    <string name="field_relocation">स्थानांतरण वजीफा (USD)</string>
+    <string name="field_match_401k" formatted="false">401(k) नियोक्ता मिलान (%)</string>
+    <string name="field_rsu_grant">4-वर्षीय RSU अनुदान (USD)</string>
+    <string name="field_effective_tax" formatted="false">प्रभावी कर दर (%)</string>
+    <string name="field_vesting_curve">वेस्टिंग शेड्यूल वक्र</string>
+    <string name="field_one_year_cliff">1-वर्षीय RSU क्लिफ लागू करें</string>
+    <string name="action_save_offer">प्रस्ताव सहेजें</string>
+    <string name="action_delete_offer">प्रस्ताव हटाएं</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">ऑफ़र लेटर और अनुदान एक्सट्रैक्टर</string>
+    <string name="extractor_subtitle_pro">पेस्ट किए गए पाठ, PDF और छवियों के लिए जेमिनी 2.5 फ्लैश (ऑफ़लाइन फ़ॉलबैक के साथ) द्वारा संचालित।</string>
+    <string name="extractor_subtitle_free">ऑफ़लाइन ऑफ़र पार्सर सक्रिय। जेमिनी 2.5 फ्लैश PDF और स्क्रीनशॉट पार्सिंग के लिए प्रो में अपग्रेड करें।</string>
+    <string name="extractor_input_hint">ऑफ़र ईमेल, मुआवजा सारांश, या RSU शर्तें यहाँ पेस्ट करें...</string>
+    <string name="action_extract_terms">शर्तें निकालें</string>
+    <string name="action_pick_pdf_image">PDF / छवि चुनें</string>
+    <string name="extractor_preview_title">निकाला गया प्रस्ताव पूर्वावलोकन</string>
+    <string name="action_add_extracted_offer">तुलना में जोड़ें</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">प्रति-प्रस्ताव सिम्युलेटर</string>
+    <string name="counter_subtitle">अपने भर्तीकर्ता को जवाब देने से पहले बातचीत के लाभ को मॉडल करें।</string>
+    <string name="counter_target_offer">मुकाबला करने के लिए आधार प्रस्ताव</string>
+    <string name="counter_base_delta">मूल वेतन वृद्धि: +%1$d%%</string>
+    <string name="counter_rsu_delta">RSU अनुदान वृद्धि: +%1$d%%</string>
+    <string name="counter_signon_delta">अतिरिक्त साइन-ऑन: +%1$s</string>
+    <string name="counter_new_4y_cola">अनुमानित 4Y COLA वास्तविक: %1$s</string>
+    <string name="action_save_counter_offer">नए प्रति-प्रस्ताव के रूप में सहेजें</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">निर्यात और मैट्रिक्स साझा करें</string>
+    <string name="export_png_title">तुलना PNG स्कोरकार्ड</string>
+    <string name="export_png_desc">साझा करने के लिए उच्च-कंट्रास्ट स्टackेड इक्विटी और COLA छवि।</string>
+    <string name="export_csv_title">वर्ष-दर-वर्ष CSV स्प्रेडशीट</string>
+    <string name="export_csv_desc">Excel या Sheets के लिए फॉर्मूला-सुरक्षित 4-वर्षीय कैशफ़्लो पंक्तियाँ।</string>
+    <string name="export_md_title">मार्डाउन मुआवजा संक्षिप्त विवरण</string>
+    <string name="export_md_desc">Notion, Obsidian, या ईमेल के लिए तैयार स्वच्छ सारांश तालिकाएँ।</string>
+    <string name="export_pdf_title">कार्यकारी PDF ब्रीफिंग (प्रो)</string>
+    <string name="export_pdf_desc">बोर्डरूम के लिए तैयार 4-वर्षीय कुल मुआवजा और क्लिफ ब्रेकडाउन PDF।</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">CompPrism प्रो अनलॉक करें</string>
+    <string name="paywall_subtitle">असीमित प्रस्तावों, AI PDF निष्कर्षण और क्लाउड बैकअप के साथ कुल स्पष्टता के साथ बातचीत करें।</string>
+    <string name="paywall_benefit_1">असीमित पक्ष-दर-पक्ष प्रस्ताव और प्रति-प्रस्ताव सिम्युलेटर</string>
+    <string name="paywall_benefit_2">जेमिनी 2.5 फ्लैश PDF और स्क्रीनशॉट ऑफ़र लेटर पार्सर</string>
+    <string name="paywall_benefit_3">कार्यकारी PDF ब्रीफिंग निर्यात और बहु-डिवाइस क्लाउड सिंक</string>
+    <string name="plan_monthly_title">मासिक प्रो</string>
+    <string name="plan_yearly_title">वार्षिक प्रो · सर्वोत्तम मूल्य</string>
+    <string name="plan_lifetime_title">आजीवन अनलॉक</string>
+    <string name="action_continue_purchase">Google Play के साथ जारी रखें</string>
+    <string name="action_restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">टर्मिनल सेटिंग्स और सिंक</string>
+    <string name="settings_appearance_section">दिखावट</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">हल्का</string>
+    <string name="theme_dark">गहरा</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक रंग</string>
+    <string name="settings_cloud_section">वैकल्पिक क्लाउड बैकअप</string>
+    <string name="settings_cloud_signed_out">केवल-ऑफ़लाइन मोड। प्रो प्रस्तावों का बैकअप लेने के लिए वैकल्पिक रूप से साइन इन करें।</string>
+    <string name="settings_cloud_signed_in">साइन इन किया गया: %1$s</string>
+    <string name="action_google_signin">Google से साइन इन करें</string>
+    <string name="action_google_signout">साइन आउट करें</string>
+    <string name="action_sync_now">अब प्रस्ताव सिंक करें</string>
+    <string name="settings_qa_section">QA और मूल्यांकन</string>
+    <string name="settings_test_pro_toggle">प्रो पूर्वावलोकन परीक्षण (ऑफ़लाइन QA)</string>
+    <string name="settings_privacy_note" formatted="false">कोर मॉडलिंग शून्य ट्रैकिंग के साथ 100% डिवाइस पर चलती है।</string>
+    <string name="action_open_privacy_policy">गोपनीयता नीति देखें</string>
+</resources>

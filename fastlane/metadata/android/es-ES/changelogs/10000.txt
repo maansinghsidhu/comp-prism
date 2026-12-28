@@ -1,0 +1,1 @@
+Versión inicial de CompPrism: comparador de ofertas laborales con acantilados RSU a 4 años, carga fiscal marginal y poder adquisitivo COLA, con lienzo de sensibilidad interactivo y extractor de ofertas compartido.

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">Terminal Penawaran RSU, Pajak &amp; COLA 4 Tahun</string>
+    <string name="widget_name">Penawaran Teratas CompPrism</string>
+    <string name="widget_description">Menunjukkan kompensasi bersih COLA 4 tahun tawaran pekerjaan teratas Anda dan tebing RSU Tahun 1.</string>
+    <string name="widget_empty_state">Tambahkan penawaran di CompPrism untuk melacak nilai COLA 4Y.</string>
+    <string name="shortcut_new_offer_short">Penawaran Baru</string>
+    <string name="shortcut_new_offer_long">Tambah Tawaran Pekerjaan</string>
+    <string name="shortcut_extract_offer_short">Urai Penawaran</string>
+    <string name="shortcut_extract_offer_long">Ekstrak Surat Penawaran</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">Pengaturan dan sinkronisasi cloud</string>
+    <string name="cd_export">Ekspor dan bagikan perbandingan</string>
+    <string name="cd_counter_offer">Simulator penawaran tandingan</string>
+    <string name="cd_close_sheet">Tutup</string>
+    <string name="cd_edit_offer">Edit penawaran</string>
+    <string name="cd_inspect_vesting">Periksa laci vesting 4 tahun</string>
+    <string name="badge_pro_active">PRO</string>
+    <string name="badge_upgrade_pro">Beralih ke Pro</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">Bandingkan Tawaran Pekerjaan Tanpa Tebak-tebakan</string>
+    <string name="empty_subtitle" formatted="false">Model tebing RSU 4 tahun, clawback sign-on, seret pajak marjinal, dan COLA daya beli secara berdampingan—100% offline.</string>
+    <string name="action_create_first_offer">Buat Penawaran Pertama</string>
+    <string name="action_load_sample_offers">Muat 2 Sampel Penawaran</string>
+    <string name="action_paste_offer_letter">Tempel atau Pindai Surat Penawaran</string>
+    <string name="action_add_offer">Tambah Penawaran</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">Pemimpin:</string>
+    <string name="summary_advantage_format">+%1$s Keunggulan COLA 4Y</string>
+    <string name="summary_single_offer_hint">Tambahkan penawaran kedua untuk membandingkan secara berdampingan.</string>
+    <string name="matrix_section_title">Matriks Penawaran Berdampingan</string>
+    <string name="matrix_mode_cola">Bersih Nyata COLA</string>
+    <string name="matrix_mode_nominal">Bersih Nominal</string>
+    <string name="matrix_stretch_bonus">Bonus Tambahan</string>
+    <string name="matrix_row_city_cola">Kota &amp; Indeks COLA</string>
+    <string name="matrix_row_base_y1">Gaji Pokok Tahun 1</string>
+    <string name="matrix_row_target_bonus">Bonus Tahunan</string>
+    <string name="matrix_row_rsu_4y">Hibah RSU 4Y</string>
+    <string name="matrix_row_vesting_curve">Jadwal Vesting</string>
+    <string name="matrix_row_y1_cliff">Tebing RSU Y1</string>
+    <string name="matrix_row_signon_relo">Sign-On + Relokasi</string>
+    <string name="matrix_row_401k">Kecocokan 401(k) 4Y</string>
+    <string name="matrix_row_tax_drag">Perkiraan Seret Pajak 4Y</string>
+    <string name="matrix_row_4y_gross">Total Kotor 4Y</string>
+    <string name="matrix_row_4y_net">Take-Home Pay Bersih 4Y</string>
+    <string name="matrix_row_4y_cola">Kekuatan Nyata COLA 4Y</string>
+    <string name="matrix_row_avg_annual">Rata-rata Bersih/COLA Tahunan</string>
+    <string name="matrix_inspect_vesting_cta">Laci Vesting 4Y</string>
+    <string name="free_tier_two_offer_note">Tingkat gratis membandingkan 2 penawaran aktif. Tingkatkan ke Pro untuk kolom tak terbatas.</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">Tebing RSU 4 Tahun &amp; Sensitivitas Saham</string>
+    <string name="canvas_section_subtitle">Seret pergerakan saham, COLA, atau tarif pajak marjinal untuk menguji take-home pay.</string>
+    <string name="canvas_legend_base">Dasar</string>
+    <string name="canvas_legend_bonus">Bonus + Sign-On</string>
+    <string name="canvas_legend_rsu">Vest RSU</string>
+    <string name="canvas_legend_tax">Seret Pajak</string>
+    <string name="label_stock_multiplier">Pergerakan Harga Saham: %1$s</string>
+    <string name="label_cola_override">Penggantian Indeks COLA: %1$s</string>
+    <string name="label_cola_default">Penggantian COLA: Per Penawaran</string>
+    <string name="label_tax_override">Penggantian Pajak Marjinal: %1$s</string>
+    <string name="label_tax_default">Penggantian Pajak: Per Penawaran</string>
+    <string name="action_reset_sensitivity">Reset Penggeser</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — Laci Vesting 4 Tahun</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">Tebing 1-Thn (B12)</string>
+    <string name="drawer_quarterly_badge">Vest Triwulanan</string>
+    <string name="drawer_clawback_format">Jendela clawback sign-on: %1$d bulan</string>
+    <string name="drawer_year_header">Tahun %1$d</string>
+    <string name="drawer_gross_label">Kotor</string>
+    <string name="drawer_tax_label">Seret Pajak</string>
+    <string name="drawer_net_label">Kas Bersih</string>
+    <string name="drawer_cola_label">Nyata COLA</string>
+    <string name="drawer_quarter_format">Q%1$d (B%2$d): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">Tawaran Pekerjaan Baru</string>
+    <string name="editor_title_edit">Edit Tawaran Pekerjaan</string>
+    <string name="field_company">Nama Perusahaan</string>
+    <string name="field_role">Peran / Level</string>
+    <string name="field_city_preset">Prasetel COLA Kota</string>
+    <string name="field_cola_index">Indeks COLA (100 = Rata-rata AS)</string>
+    <string name="field_base_salary">Gaji Pokok (USD/thn)</string>
+    <string name="field_base_growth" formatted="false">Pertumbuhan Merit Tahunan (%)</string>
+    <string name="field_target_bonus" formatted="false">Bonus Target (%)</string>
+    <string name="field_stretch_bonus" formatted="false">Bonus Tambahan (%)</string>
+    <string name="field_sign_on">Bonus Sign-On (USD)</string>
+    <string name="field_clawback_months">Clawback Sign-On (Bulan)</string>
+    <string name="field_relocation">Tunjangan Relokasi (USD)</string>
+    <string name="field_match_401k" formatted="false">Kecocokan Pemberi Kerja 401(k) (%)</string>
+    <string name="field_rsu_grant">Hibah RSU 4 Tahun (USD)</string>
+    <string name="field_effective_tax" formatted="false">Tarif Pajak Efektif (%)</string>
+    <string name="field_vesting_curve">Kurva Jadwal Vesting</string>
+    <string name="field_one_year_cliff">Terapkan Tebing RSU 1 Tahun</string>
+    <string name="action_save_offer">Simpan Penawaran</string>
+    <string name="action_delete_offer">Hapus Penawaran</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">Ekstraktor Surat Penawaran &amp; Hibah</string>
+    <string name="extractor_subtitle_pro">Didukung oleh Gemini 2.5 Flash (dengan cadangan offline) untuk teks tempel, PDF &amp; gambar.</string>
+    <string name="extractor_subtitle_free">Pengurai penawaran offline aktif. Tingkatkan ke Pro untuk penguraian PDF &amp; tangkapan layar Gemini 2.5 Flash.</string>
+    <string name="extractor_input_hint">Tempel email penawaran, ringkasan kompensasi, atau ketentuan RSU...</string>
+    <string name="action_extract_terms">Ekstrak Ketentuan</string>
+    <string name="action_pick_pdf_image">Pilih PDF / Gambar</string>
+    <string name="extractor_preview_title">Pratinjau Penawaran yang Diekstrak</string>
+    <string name="action_add_extracted_offer">Tambahkan ke Perbandingan</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">Simulator Penawaran Tandingan</string>
+    <string name="counter_subtitle">Model daya tawar negosiasi sebelum membalas perekrut Anda.</string>
+    <string name="counter_target_offer">Penawaran Dasar untuk Dilawan</string>
+    <string name="counter_base_delta">Kenaikan Gaji Pokok: +%1$d%%</string>
+    <string name="counter_rsu_delta">Kenaikan Hibah RSU: +%1$d%%</string>
+    <string name="counter_signon_delta">Sign-On Tambahan: +%1$s</string>
+    <string name="counter_new_4y_cola">Proyeksi Nyata COLA 4Y: %1$s</string>
+    <string name="action_save_counter_offer">Simpan sebagai Penawaran Tandingan Baru</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">Ekspor &amp; Bagikan Matriks</string>
+    <string name="export_png_title">Kartu Skor PNG Perbandingan</string>
+    <string name="export_png_desc">Gambar ekuitas &amp; COLA bertumpuk kontras tinggi untuk dibagikan.</string>
+    <string name="export_csv_title">Spreadsheet CSV Tahun-per-Tahun</string>
+    <string name="export_csv_desc">Baris arus kas 4 tahun yang aman dari rumus untuk Excel atau Sheets.</string>
+    <string name="export_md_title">Ringkasan Kompensasi Markdown</string>
+    <string name="export_md_desc">Tabel ringkasan bersih siap untuk Notion, Obsidian, atau email.</string>
+    <string name="export_pdf_title">Briefing PDF Eksekutif (Pro)</string>
+    <string name="export_pdf_desc">PDF rincian total kompensasi &amp; tebing 4 tahun siap ruang rapat.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Buka Kunci CompPrism Pro</string>
+    <string name="paywall_subtitle">Negosiasikan dengan kejelasan total di semua penawaran tak terbatas, ekstraksi PDF AI &amp; cadangan cloud.</string>
+    <string name="paywall_benefit_1">Penawaran berdampingan tak terbatas &amp; Simulator Penawaran Tandingan</string>
+    <string name="paywall_benefit_2">Pengurai surat penawaran PDF &amp; tangkapan layar Gemini 2.5 Flash</string>
+    <string name="paywall_benefit_3">Ekspor briefing PDF eksekutif &amp; sinkronisasi cloud multi-perangkat</string>
+    <string name="plan_monthly_title">Pro Bulanan</string>
+    <string name="plan_yearly_title">Pro Tahunan · Nilai Terbaik</string>
+    <string name="plan_lifetime_title">Buka Kunci Seumur Hidup</string>
+    <string name="action_continue_purchase">Lanjutkan dengan Google Play</string>
+    <string name="action_restore_purchases">Pulihkan Pembelian</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Pengaturan Terminal &amp; Sinkronisasi</string>
+    <string name="settings_appearance_section">Tampilan</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_dynamic_color">Warna Dinamis Material You</string>
+    <string name="settings_cloud_section">Cadangan Cloud Opsional</string>
+    <string name="settings_cloud_signed_out">Mode khusus offline. Masuk secara opsional untuk mencadangkan penawaran Pro.</string>
+    <string name="settings_cloud_signed_in">Masuk sebagai: %1$s</string>
+    <string name="action_google_signin">Masuk dengan Google</string>
+    <string name="action_google_signout">Keluar</string>
+    <string name="action_sync_now">Sinkronkan Penawaran Sekarang</string>
+    <string name="settings_qa_section">QA &amp; Evaluasi</string>
+    <string name="settings_test_pro_toggle">Uji Pratinjau Pro (QA Offline)</string>
+    <string name="settings_privacy_note" formatted="false">Pemodelan inti berjalan 100% di perangkat tanpa pelacakan.</string>
+    <string name="action_open_privacy_policy">Lihat Kebijakan Privasi</string>
+</resources>

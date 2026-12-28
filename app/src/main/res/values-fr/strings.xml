@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">Terminal d\'Offres RSU, Impôts et COLA sur 4 Ans</string>
+    <string name="widget_name">Offre Principale CompPrism</string>
+    <string name="widget_description">Affiche le gain net COLA sur 4 ans et le palier RSU de l\'Année 1 de votre meilleure offre.</string>
+    <string name="widget_empty_state">Ajoutez des offres dans CompPrism pour suivre la valeur COLA sur 4A.</string>
+    <string name="shortcut_new_offer_short">Nouvelle Offre</string>
+    <string name="shortcut_new_offer_long">Ajouter une Offre d\'Emploi</string>
+    <string name="shortcut_extract_offer_short">Analyser l\'Offre</string>
+    <string name="shortcut_extract_offer_long">Extraire la Lettre d\'Offre</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">Paramètres et synchronisation cloud</string>
+    <string name="cd_export">Exporter et partager la comparaison</string>
+    <string name="cd_counter_offer">Simulateur de contre-offre</string>
+    <string name="cd_close_sheet">Fermer</string>
+    <string name="cd_edit_offer">Modifier l\'offre</string>
+    <string name="cd_inspect_vesting">Inspecter le tiroir de acquisition sur 4 ans</string>
+    <string name="badge_pro_active">PRO</string>
+    <string name="badge_upgrade_pro">Passer Pro</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">Comparez les Offres d\'Emploi Sans Deviner</string>
+    <string name="empty_subtitle" formatted="false">Modélisez les paliers RSU sur 4 ans, les clauses de restitution de bonus, la pression fiscale marginale et le pouvoir d\'achat COLA côte à côte—100 % hors ligne.</string>
+    <string name="action_create_first_offer">Créer la Première Offre</string>
+    <string name="action_load_sample_offers">Charger 2 Offres d\'Exemple</string>
+    <string name="action_paste_offer_letter">Coller ou Scanner la Lettre d\'Offre</string>
+    <string name="action_add_offer">Ajouter une Offre</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">Leader :</string>
+    <string name="summary_advantage_format">+%1$s d\'avantage COLA sur 4A</string>
+    <string name="summary_single_offer_hint">Ajoutez une deuxième offre pour comparer côte à côte.</string>
+    <string name="matrix_section_title">Matrice d\'Offres Côte à Côte</string>
+    <string name="matrix_mode_cola">Net Réel COLA</string>
+    <string name="matrix_mode_nominal">Net Nominal</string>
+    <string name="matrix_stretch_bonus">Bonus Étendu</string>
+    <string name="matrix_row_city_cola">Ville et Indice COLA</string>
+    <string name="matrix_row_base_y1">Salaire de Base A1</string>
+    <string name="matrix_row_target_bonus">Bonus Annuel</string>
+    <string name="matrix_row_rsu_4y">Attribution RSU 4A</string>
+    <string name="matrix_row_vesting_curve">Calendrier d\'Acquisition</string>
+    <string name="matrix_row_y1_cliff">Palier RSU A1</string>
+    <string name="matrix_row_signon_relo">Signature + Déménagement</string>
+    <string name="matrix_row_401k">Abondement 401(k) 4A</string>
+    <string name="matrix_row_tax_drag">Pression Fiscale Est. 4A</string>
+    <string name="matrix_row_4y_gross">Total Brut 4A</string>
+    <string name="matrix_row_4y_net">Net en Poche 4A</string>
+    <string name="matrix_row_4y_cola">Pouvoir Réel COLA 4A</string>
+    <string name="matrix_row_avg_annual">Moyenne Nette Annuelle/COLA</string>
+    <string name="matrix_inspect_vesting_cta">Tiroir d\'Acquisition 4A</string>
+    <string name="free_tier_two_offer_note">La version gratuite compare 2 offres actives. Passez à Pro pour des colonnes illimitées.</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">Palier RSU sur 4 Ans et Sensibilité Boursière</string>
+    <string name="canvas_section_subtitle">Faites glisser l\'évolution des actions, le COLA ou le taux d\'imposition marginal pour tester la résistance du salaire.</string>
+    <string name="canvas_legend_base">Base</string>
+    <string name="canvas_legend_bonus">Bonus + Signature</string>
+    <string name="canvas_legend_rsu">Acquisition RSU</string>
+    <string name="canvas_legend_tax">Pression Fiscale</string>
+    <string name="label_stock_multiplier">Évolution de l\'Action : %1$s</string>
+    <string name="label_cola_override">Surcharge Indice COLA : %1$s</string>
+    <string name="label_cola_default">Surcharge COLA : Par Offre</string>
+    <string name="label_tax_override">Surcharge Impôt Marginal : %1$s</string>
+    <string name="label_tax_default">Surcharge Impôt : Par Offre</string>
+    <string name="action_reset_sensitivity">Réinitialiser les Curseurs</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — Tiroir d\'Acquisition sur 4 Ans</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">Palier 1 An (M12)</string>
+    <string name="drawer_quarterly_badge">Acquisition Trimestrielle</string>
+    <string name="drawer_clawback_format">Fenêtre de restitution du bonus de signature : %1$d mois</string>
+    <string name="drawer_year_header">Année %1$d</string>
+    <string name="drawer_gross_label">Brut</string>
+    <string name="drawer_tax_label">Pression Fiscale</string>
+    <string name="drawer_net_label">Trésorerie Nette</string>
+    <string name="drawer_cola_label">Réel COLA</string>
+    <string name="drawer_quarter_format">T%1$d (M%2$d) : %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">Nouvelle Offre d\'Emploi</string>
+    <string name="editor_title_edit">Modifier l\'Offre d\'Emploi</string>
+    <string name="field_company">Nom de l\'Entreprise</string>
+    <string name="field_role">Rôle / Niveau</string>
+    <string name="field_city_preset">Préréglage COLA de la Ville</string>
+    <string name="field_cola_index">Indice COLA (100 = Moyenne US)</string>
+    <string name="field_base_salary">Salaire de Base (USD/an)</string>
+    <string name="field_base_growth" formatted="false">Croissance Annuelle au Merite (%)</string>
+    <string name="field_target_bonus" formatted="false">Bonus Cible (%)</string>
+    <string name="field_stretch_bonus" formatted="false">Bonus Étendu (%)</string>
+    <string name="field_sign_on">Bonus de Signature (USD)</string>
+    <string name="field_clawback_months">Restitution de Signature (Mois)</string>
+    <string name="field_relocation">Indemnité de Déménagement (USD)</string>
+    <string name="field_match_401k" formatted="false">Abondement Employeur 401(k) (%)</string>
+    <string name="field_rsu_grant">Attribution RSU sur 4 Ans (USD)</string>
+    <string name="field_effective_tax" formatted="false">Taux d\'Imposition Effectif (%)</string>
+    <string name="field_vesting_curve">Courbe d\'Acquisition</string>
+    <string name="field_one_year_cliff">Appliquer le Palier RSU d\'1 An</string>
+    <string name="action_save_offer">Enregistrer l\'Offre</string>
+    <string name="action_delete_offer">Supprimer l\'Offre</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">Extracteur de Lettre d\'Offre et RSU</string>
+    <string name="extractor_subtitle_pro">Propulsé par Gemini 2.5 Flash (avec solution de secours hors ligne) pour le texte collé, les PDF et les images.</string>
+    <string name="extractor_subtitle_free">Analyseur d\'offres hors ligne actif. Passez à Pro pour l\'analyse PDF et captures par Gemini 2.5 Flash.</string>
+    <string name="extractor_input_hint">Collez l\'e-mail d\'offre, le résumé de rémunération ou les termes RSU...</string>
+    <string name="action_extract_terms">Extraire les Termes</string>
+    <string name="action_pick_pdf_image">Sélectionner un PDF / Image</string>
+    <string name="extractor_preview_title">Aperçu de l\'Offre Extraite</string>
+    <string name="action_add_extracted_offer">Ajouter à la Comparaison</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">Simulateur de Contre-Offre</string>
+    <string name="counter_subtitle">Modélisez votre levier de négociation avant de répondre à votre recruteur.</string>
+    <string name="counter_target_offer">Offre de Base à Contrer</string>
+    <string name="counter_base_delta">Augmentation du Salaire de Base : +%1$d%%</string>
+    <string name="counter_rsu_delta">Augmentation de l\'Attribution RSU : +%1$d%%</string>
+    <string name="counter_signon_delta">Bonus de Signature Supplémentaire : +%1$s</string>
+    <string name="counter_new_4y_cola">COLA Réel Projeté sur 4A : %1$s</string>
+    <string name="action_save_counter_offer">Enregistrer comme Nouvelle Contre-Offre</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">Exporter et Partager la Matrice</string>
+    <string name="export_png_title">Fiche de Score PNG de Comparaison</string>
+    <string name="export_png_desc">Image empilée de capitaux propres et COLA à fort contraste pour le partage.</string>
+    <string name="export_csv_title">Tableur CSV Année par Année</string>
+    <string name="export_csv_desc">Lignes de flux de trésorerie sur 4 ans sécurisées pour les formules Excel ou Sheets.</string>
+    <string name="export_md_title">Rapport de Rémunération en Markdown</string>
+    <string name="export_md_desc">Tableaux récapitulatifs propres prêts pour Notion, Obsidian ou e-mail.</string>
+    <string name="export_pdf_title">Briefing Exécutif en PDF (Pro)</string>
+    <string name="export_pdf_desc">PDF de synthèse de rémunération totale et paliers prêt pour la direction.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Déverrouiller CompPrism Pro</string>
+    <string name="paywall_subtitle">Négociez en toute clarté grâce aux offres illimitées, l\'extraction PDF par IA et la sauvegarde cloud.</string>
+    <string name="paywall_benefit_1">Offres côte à côte illimitées et Simulateur de Contre-Offre</string>
+    <string name="paywall_benefit_2">Analyseur de lettres d\'offre en PDF et capture par Gemini 2.5 Flash</string>
+    <string name="paywall_benefit_3">Exportation de briefing exécutif en PDF et synchronisation multi-appareil</string>
+    <string name="plan_monthly_title">Pro Mensuel</string>
+    <string name="plan_yearly_title">Pro Annuel · Meilleure Valeur</string>
+    <string name="plan_lifetime_title">Déverrouillage à Vie</string>
+    <string name="action_continue_purchase">Continuer avec Google Play</string>
+    <string name="action_restore_purchases">Restaurer les Achats</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Paramètres du Terminal et Synchronisation</string>
+    <string name="settings_appearance_section">Apparence</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="settings_dynamic_color">Couleur Dynamique Material You</string>
+    <string name="settings_cloud_section">Sauvegarde Cloud Optionnelle</string>
+    <string name="settings_cloud_signed_out">Mode hors ligne uniquement. Connectez-vous optionnellement pour sauvegarder les offres Pro.</string>
+    <string name="settings_cloud_signed_in">Connecté en tant que : %1$s</string>
+    <string name="action_google_signin">Se Connecter avec Google</string>
+    <string name="action_google_signout">Se Déconnecter</string>
+    <string name="action_sync_now">Synchroniser les Offres Maintenant</string>
+    <string name="settings_qa_section">QA et Évaluation</string>
+    <string name="settings_test_pro_toggle">Tester l\'Aperçu Pro (QA Hors Ligne)</string>
+    <string name="settings_privacy_note" formatted="false">La modélisation principale s\'exécute à 100 % sur l\'appareil sans suivi.</string>
+    <string name="action_open_privacy_policy">Afficher la Politique de Confidentialité</string>
+</resources>

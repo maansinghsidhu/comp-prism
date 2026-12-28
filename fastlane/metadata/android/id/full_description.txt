@@ -1,0 +1,14 @@
+Evaluasi tawaran pekerjaan teknis dan eksekutif dengan presisi. CompPrism memodelkan tebing vesting RSU 4 tahun, clawback bonus sign-on, seret pajak marjinal, kecocokan 401(k), dan normalisasi COLA daya beli secara berdampingan—100% offline dengan dinding tanpa login.
+
+FITUR UTAMA
+• Matriks Penawaran Berdampingan: Bandingkan pertumbuhan dasar, bonus target/stretch, hibah RSU, pajak efektif, dan take-home pay bersih COLA nyata.
+• Kanvas Sensitivitas &amp; RSU 4 Tahun Interaktif: Seret pengali harga saham (-50% hingga +200%), indeks COLA, dan tarif pajak untuk menguji kenaikan ekuitas Anda.
+• Laci Vesting yang Dapat Diperluas: Periksa tonggak vesting triwulanan Tahun 1–4, lonjakan tebing Bulan-12, dan jendela clawback sign-on.
+• Target Bagikan Android: Bagikan email penawaran, teks, atau PDF dari Gmail dan File langsung ke CompPrism.
+• Ekspor Instan: Bagikan kartu skor PNG Perbandingan kontras tinggi, spreadsheet CSV aman rumus, dan ringkasan Markdown.
+
+COMPPRISM PRO
+• Kolom penawaran tak terbatas dan Simulator Negosiasi Penawaran Tandingan
+• Ekstraktor surat penawaran PDF &amp; tangkapan layar Gemini 2.5 Flash
+• Ekspor Briefing Total-Kompensasi PDF Eksekutif
+• Cadangan Cloud multi-perangkat opsional via Google Sign-In

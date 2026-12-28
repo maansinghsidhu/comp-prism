@@ -1,0 +1,3 @@
+• Erste deutsche Lokalisierung für CompPrism hinzugefügt.
+• Optimierte RSU-Cliff-Berechnungen und erweiterte COLA-Kaufkraftindizes.
+• Verbesserte Offline-Leistung und Stabilität der Angebotsextraktion.

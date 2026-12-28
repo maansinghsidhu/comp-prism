@@ -1,0 +1,14 @@
+Evaluate tech and executive job offers with precision. CompPrism models 4-year RSU vesting cliffs, sign-on bonus clawbacks, marginal tax drag, 401(k) match, and purchasing-power COLA normalization side-by-side—100% offline with zero login wall.
+
+KEY FEATURES
+• Side-by-Side Offer Matrix: Compare base growth, target/stretch bonuses, RSU grants, effective taxes, and real COLA net take-home pay.
+• Interactive 4-Year RSU & Sensitivity Canvas: Drag stock price multipliers (-50% to +200%), COLA index, and tax rates to stress-test your equity upside.
+• Expandable Vesting Drawer: Inspect Year 1–4 quarterly vesting milestones, Month-12 cliff spikes, and sign-on clawback windows.
+• Android Share Target: Share offer emails, text, or PDFs from Gmail and Files straight into CompPrism.
+• Instant Exports: Share high-contrast Comparison PNG scorecards, formula-safe CSV spreadsheets, and Markdown summaries.
+
+COMPPRISM PRO
+• Unlimited offer columns and Counter-Offer Negotiation Simulator
+• Gemini 2.5 Flash PDF & screenshot offer letter extractor
+• Executive PDF Total-Comp Briefing export
+• Optional multi-device Cloud Backup via Google Sign-In

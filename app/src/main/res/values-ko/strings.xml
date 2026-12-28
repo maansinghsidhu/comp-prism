@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">4년 RSU, 세금 및 물가조정(COLA) 오퍼 터미널</string>
+    <string name="widget_name">CompPrism 주요 오퍼</string>
+    <string name="widget_description">주요 입사 제안의 4년 물가조정 순보상 및 1년 차 RSU 클리프를 표시합니다.</string>
+    <string name="widget_empty_state">CompPrism에 오퍼를 추가하여 4년 물가조정 가치를 추적하세요.</string>
+    <string name="shortcut_new_offer_short">새 오퍼</string>
+    <string name="shortcut_new_offer_long">입사 제안 추가</string>
+    <string name="shortcut_extract_offer_short">오퍼 분석</string>
+    <string name="shortcut_extract_offer_long">오퍼 레터 추출</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">설정 및 클라우드 동기화</string>
+    <string name="cd_export">비교 결과 내보내기 및 공유</string>
+    <string name="cd_counter_offer">카운터 오퍼 시뮬레이터</string>
+    <string name="cd_close_sheet">닫기</string>
+    <string name="cd_edit_offer">오퍼 수정</string>
+    <string name="cd_inspect_vesting">4년 베스팅 드로어 보기</string>
+    <string name="badge_pro_active">PRO</string>
+    <string name="badge_upgrade_pro">Pro로 업그레이드</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">추측 없이 입사 오퍼 비교하기</string>
+    <string name="empty_subtitle" formatted="false">4년 RSU 클리프, 사이사인 보너스 반환 조건, 한계세율 부담, 구매력 물가조정(COLA)을 나란히 비교하세요—100% 오프라인.</string>
+    <string name="action_create_first_offer">첫 번째 오퍼 만들기</string>
+    <string name="action_load_sample_offers">샘플 오퍼 2개 불러오기</string>
+    <string name="action_paste_offer_letter">오퍼 레터 붙여넣기 또는 스캔</string>
+    <string name="action_add_offer">오퍼 추가</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">선두:</string>
+    <string name="summary_advantage_format">+%1$s 4년 COLA 우위</string>
+    <string name="summary_single_offer_hint">두 번째 오퍼를 추가하여 나란히 비교하세요.</string>
+    <string name="matrix_section_title">사이드바이사이드 오퍼 매트릭스</string>
+    <string name="matrix_mode_cola">COLA 실질 순수령액</string>
+    <string name="matrix_mode_nominal">명목 순수령액</string>
+    <string name="matrix_stretch_bonus">스트레치 보너스</string>
+    <string name="matrix_row_city_cola">도시 &amp; COLA 지수</string>
+    <string name="matrix_row_base_y1">1년 차 기본급</string>
+    <string name="matrix_row_target_bonus">연간 보너스</string>
+    <string name="matrix_row_rsu_4y">4년 RSU 부여</string>
+    <string name="matrix_row_vesting_curve">베스팅 일정</string>
+    <string name="matrix_row_y1_cliff">1년 차 RSU 클리프</string>
+    <string name="matrix_row_signon_relo">사이사인 + 이주비</string>
+    <string name="matrix_row_401k">4년 401(k) 매칭</string>
+    <string name="matrix_row_tax_drag">4년 예상 세금 부담</string>
+    <string name="matrix_row_4y_gross">4년 총 급여</string>
+    <string name="matrix_row_4y_net">4년 순수령 총액</string>
+    <string name="matrix_row_4y_cola">4년 COLA 실질 구매력</string>
+    <string name="matrix_row_avg_annual">평균 연간 순수령 / COLA</string>
+    <string name="matrix_inspect_vesting_cta">4년 베스팅 드로어</string>
+    <string name="free_tier_two_offer_note">무료 티어는 2개의 활성 오퍼를 비교합니다. 무제한 열을 위해 Pro로 업그레이드하세요.</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">4년 RSU 클리프 &amp; 주가 민감도</string>
+    <string name="canvas_section_subtitle">주가 변동, COLA, 한계세율을 드래그하여 실수령액을 스트레스 테스트하세요.</string>
+    <string name="canvas_legend_base">기본급</string>
+    <string name="canvas_legend_bonus">보너스 + 사이사인</string>
+    <string name="canvas_legend_rsu">RSU 베스트</string>
+    <string name="canvas_legend_tax">세금 부담</string>
+    <string name="label_stock_multiplier">주가 변동: %1$s</string>
+    <string name="label_cola_override">COLA 지수 재정의: %1$s</string>
+    <string name="label_cola_default">COLA 재정의: 오퍼별</string>
+    <string name="label_tax_override">한계세율 재정의: %1$s</string>
+    <string name="label_tax_default">세율 재정의: 오퍼별</string>
+    <string name="action_reset_sensitivity">슬라이더 초기화</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — 4년 베스팅 드로어</string>
+    <string name="drawer_subtitle_format">%1$s · COLA %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">1년 차 클리프 (M12)</string>
+    <string name="drawer_quarterly_badge">분기별 베스팅</string>
+    <string name="drawer_clawback_format">사이사인 반환 기간: %1$d개월</string>
+    <string name="drawer_year_header">%1$d년 차</string>
+    <string name="drawer_gross_label">총액</string>
+    <string name="drawer_tax_label">세금 부담</string>
+    <string name="drawer_net_label">현금 순액</string>
+    <string name="drawer_cola_label">COLA 실질</string>
+    <string name="drawer_quarter_format">Q%1$d (M%2$d): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">새 입사 오퍼</string>
+    <string name="editor_title_edit">입사 오퍼 수정</string>
+    <string name="field_company">회사 이름</string>
+    <string name="field_role">직무 / 직급</string>
+    <string name="field_city_preset">도시 COLA 프리셋</string>
+    <string name="field_cola_index">COLA 지수 (100 = 미국 평균)</string>
+    <string name="field_base_salary">기본급 (USD/년)</string>
+    <string name="field_base_growth" formatted="false">연간 인상률 (%)</string>
+    <string name="field_target_bonus" formatted="false">목표 보너스 (%)</string>
+    <string name="field_stretch_bonus" formatted="false">스트레치 보너스 (%)</string>
+    <string name="field_sign_on">사이사인 보너스 (USD)</string>
+    <string name="field_clawback_months">사이사인 반환 (개월)</string>
+    <string name="field_relocation">이주 지원금 (USD)</string>
+    <string name="field_match_401k" formatted="false">401(k) 회사 매칭 (%)</string>
+    <string name="field_rsu_grant">4년 RSU 부여액 (USD)</string>
+    <string name="field_effective_tax" formatted="false">유효 세율 (%)</string>
+    <string name="field_vesting_curve">베스팅 일정 곡선</string>
+    <string name="field_one_year_cliff">1년 RSU 클리프 적용</string>
+    <string name="action_save_offer">오퍼 저장</string>
+    <string name="action_delete_offer">오퍼 삭제</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">오퍼 레터 &amp; 그랜트 추출기</string>
+    <string name="extractor_subtitle_pro">Gemini 2.5 Flash 탑재 (오프라인 폴백 지원), 텍스트, PDF 및 이미지 지원.</string>
+    <string name="extractor_subtitle_free">오프라인 오퍼 파서가 활성화되었습니다. PDF 및 스크린샷 분석을 위해 Pro로 업그레이드하세요.</string>
+    <string name="extractor_input_hint">오퍼 이메일, 보상 요약 또는 RSU 조건을 붙여넣으세요...</string>
+    <string name="action_extract_terms">조건 추출</string>
+    <string name="action_pick_pdf_image">PDF / 이미지 선택</string>
+    <string name="extractor_preview_title">추출된 오퍼 미리보기</string>
+    <string name="action_add_extracted_offer">비교에 추가</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">카운터 오퍼 시뮬레이터</string>
+    <string name="counter_subtitle">리루루터에게 회신하기 전에 협상 레버리지를 모델링하세요.</string>
+    <string name="counter_target_offer">대응할 기본 오퍼</string>
+    <string name="counter_base_delta">기본급 인상: +%1$d%%</string>
+    <string name="counter_rsu_delta">RSU 부여 인상: +%1$d%%</string>
+    <string name="counter_signon_delta">추가 사이사인: +%1$s</string>
+    <string name="counter_new_4y_cola">예상 4년 COLA 실질: %1$s</string>
+    <string name="action_save_counter_offer">새 카운터 오퍼로 저장</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">매트릭스 내보내기 &amp; 공유</string>
+    <string name="export_png_title">비교 PNG 스코어카드</string>
+    <string name="export_png_desc">공유를 위한 고대비 지분 및 COLA 누적 이미지.</string>
+    <string name="export_csv_title">연도별 CSV 스프레드시트</string>
+    <string name="export_csv_desc">Excel 또는 Sheets용 수식 안전한 4년 현금흐름 행.</string>
+    <string name="export_md_title">Markdown 보상 요약</string>
+    <string name="export_md_desc">Notion, Obsidian 또는 이메일에 바로 사용할 수 있는 깔끔한 요약 표.</string>
+    <string name="export_pdf_title">임원용 PDF 브리핑 (Pro)</string>
+    <string name="export_pdf_desc">이사회 수준의 4년 총 보상 및 클리프 내역 PDF.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">CompPrism Pro 잠금 해제</string>
+    <string name="paywall_subtitle">무제한 오퍼, AI PDF 추출 및 클라우드 백업으로 완벽한 투명성을 가지고 협상하세요.</string>
+    <string name="paywall_benefit_1">무제한 사이사이드 오퍼 및 카운터 오퍼 시뮬레이터</string>
+    <string name="paywall_benefit_2">Gemini 2.5 Flash PDF 및 스크린샷 오퍼 레터 파서</string>
+    <string name="paywall_benefit_3">임원용 PDF 브리핑 내보내기 및 멀티디바이스 클라우드 동기화</string>
+    <string name="plan_monthly_title">월간 Pro</string>
+    <string name="plan_yearly_title">연간 Pro · 최고의 선택</string>
+    <string name="plan_lifetime_title">평생 소장 잠금 해제</string>
+    <string name="action_continue_purchase">Google Play로 계속</string>
+    <string name="action_restore_purchases">구매 복원</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">터미널 설정 &amp; 동기화</string>
+    <string name="settings_appearance_section">모양</string>
+    <string name="theme_system">시스템</string>
+    <string name="theme_light">라이트</string>
+    <string name="theme_dark">다크</string>
+    <string name="settings_dynamic_color">Material You 다이내믹 컬러</string>
+    <string name="settings_cloud_section">선택적 클라우드 백업</string>
+    <string name="settings_cloud_signed_out">오프라인 전용 모드. Pro 오퍼를 백업하려면 선택적으로 로그인하세요.</string>
+    <string name="settings_cloud_signed_in">로그인됨: %1$s</string>
+    <string name="action_google_signin">Google로 로그인</string>
+    <string name="action_google_signout">로그아웃</string>
+    <string name="action_sync_now">지금 오퍼 동기화</string>
+    <string name="settings_qa_section">QA &amp; 평가</string>
+    <string name="settings_test_pro_toggle">Pro 미리보기 테스트 (오프라인 QA)</string>
+    <string name="settings_privacy_note" formatted="false">핵심 모델링은 추적 없이 100% 기기 내에서 실행됩니다.</string>
+    <string name="action_open_privacy_policy">개인정보 처리방침 보기</string>
+</resources>

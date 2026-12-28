@@ -1,0 +1,1 @@
+Version initiale de CompPrism : comparateur d'offres d'emploi avec palier RSU sur 4 ans, pression fiscale marginale et pouvoir d'achat COLA, doté d'un canevas de sensibilité interactif et d'un extracteur d'offres partagé.

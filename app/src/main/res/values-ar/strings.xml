@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompPrism</string>
+    <string name="app_tagline">محطة عروض الأسهم، الضرائب وتكلفة المعيشة لمدة 4 سنوات</string>
+    <string name="widget_name">عرض CompPrism المميز</string>
+    <string name="widget_description">يعرض صافي تعويضات تكلفة المعيشة لمدة 4 سنوات لعرض الوظيفة الأبرز ومنحنى RSU للسنة الأولى.</string>
+    <string name="widget_empty_state">أضف عروضاً في CompPrism لتتبع قيمة تكلفة المعيشة لمدة 4 سنوات.</string>
+    <string name="shortcut_new_offer_short">عرض جديد</string>
+    <string name="shortcut_new_offer_long">إضافة عرض عمل</string>
+    <string name="shortcut_extract_offer_short">تحليل العرض</string>
+    <string name="shortcut_extract_offer_long">استخراج خطاب العرض</string>
+
+    <!-- Top Bar & Navigation -->
+    <string name="cd_settings">الإعدادات والمزامنة السحابية</string>
+    <string name="cd_export">تصدير ومشاركة المقارنة</string>
+    <string name="cd_counter_offer">محاكي العرض المضاد</string>
+    <string name="cd_close_sheet">إغلاق</string>
+    <string name="cd_edit_offer">تعديل العرض</string>
+    <string name="cd_inspect_vesting">فحص درج استحقاق 4 سنوات</string>
+    <string name="badge_pro_active">محترف</string>
+    <string name="badge_upgrade_pro">الترقية إلى المحترف</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_title">قارن عروض العمل بدون تخمين</string>
+    <string name="empty_subtitle" formatted="false">نمذج منحنيات RSU لمدة 4 سنوات، وشروط استرداد مكافآت التوقيع، وعبء الضرائب الهامشية، وقوة الشراء لتكلفة المعيشة جنباً إلى جنب—100% بدون إنترنت.</string>
+    <string name="action_create_first_offer">إنشاء العرض الأول</string>
+    <string name="action_load_sample_offers">تحميل عرضين تجريبيين</string>
+    <string name="action_paste_offer_letter">لصق أو مسح خطاب العرض</string>
+    <string name="action_add_offer">إضافة عرض</string>
+
+    <!-- Executive Summary & Matrix Grid -->
+    <string name="summary_leader_prefix">المتصدر:</string>
+    <string name="summary_advantage_format">+%1$s ميزة تكلفة المعيشة 4 سنوات</string>
+    <string name="summary_single_offer_hint">أضف عرضاً ثانياً للمقارنة جنباً إلى جنب.</string>
+    <string name="matrix_section_title">مصفوفة العروض جنباً إلى جنب</string>
+    <string name="matrix_mode_cola">صافي حقيقي بتكلفة المعيشة</string>
+    <string name="matrix_mode_nominal">الصافي الاسمي</string>
+    <string name="matrix_stretch_bonus">مكافأة إضافية</string>
+    <string name="matrix_row_city_cola">المدينة ومؤشر تكلفة المعيشة</string>
+    <string name="matrix_row_base_y1">الراتب الأساسي السنة 1</string>
+    <string name="matrix_row_target_bonus">المكافأة السنوية</string>
+    <string name="matrix_row_rsu_4y">منحة RSU لـ 4 سنوات</string>
+    <string name="matrix_row_vesting_curve">جدول الاستحقاق</string>
+    <string name="matrix_row_y1_cliff">منحنى RSU للسنة الأولى</string>
+    <string name="matrix_row_signon_relo">التوقيع + الانتقال</string>
+    <string name="matrix_row_401k">مطابقة 401(k) لـ 4 سنوات</string>
+    <string name="matrix_row_tax_drag">عبء الضرائب المقدر لـ 4 سنوات</string>
+    <string name="matrix_row_4y_gross">إجمالي 4 سنوات</string>
+    <string name="matrix_row_4y_net">صافي الدخل لـ 4 سنوات</string>
+    <string name="matrix_row_4y_cola">القوة الحقيقية لتكلفة المعيشة لـ 4 سنوات</string>
+    <string name="matrix_row_avg_annual">متوسط الصافي السنوي / تكلفة المعيشة</string>
+    <string name="matrix_inspect_vesting_cta">درج استحقاق 4 سنوات</string>
+    <string name="free_tier_two_offer_note">النسخة المجانية تقارن عرضين نشطين. قم بالترقية للإصدار المحترف لعدد غير محدود.</string>
+
+    <!-- Signature Canvas: RSU Cliff & Sensitivity -->
+    <string name="canvas_section_title">منحنى RSU لـ 4 سنوات وحساسية الأسهم</string>
+    <string name="canvas_section_subtitle">اسحب حركة الأسهم، أو تكلفة المعيشة، أو معدل الضريبة الهامشي لاختبار ضغط صافي الدخل.</string>
+    <string name="canvas_legend_base">الأساس</string>
+    <string name="canvas_legend_bonus">المكافأة + التوقيع</string>
+    <string name="canvas_legend_rsu">استحقاق RSU</string>
+    <string name="canvas_legend_tax">عبء الضرائب</string>
+    <string name="label_stock_multiplier">حركة سعر السهم: %1$s</string>
+    <string name="label_cola_override">تجاوز مؤشر تكلفة المعيشة: %1$s</string>
+    <string name="label_cola_default">تجاوز تكلفة المعيشة: حسب العرض</string>
+    <string name="label_tax_override">تجاوز الضريبة الهامشية: %1$s</string>
+    <string name="label_tax_default">تجاوز الضريبة: حسب العرض</string>
+    <string name="action_reset_sensitivity">إعادة تعيين أشرطة التمرير</string>
+
+    <!-- Expandable Year-by-Year Vesting Drawer -->
+    <string name="drawer_title_format">%1$s — درج استحقاق 4 سنوات</string>
+    <string name="drawer_subtitle_format">%1$s · تكلفة المعيشة %2$d · %3$s</string>
+    <string name="drawer_cliff_badge">منحنى سنة واحدة (الشهر 12)</string>
+    <string name="drawer_quarterly_badge">استحقاق ربع سنوي</string>
+    <string name="drawer_clawback_format">نافذة استرداد مكافأة التوقيع: %1$d أشهر</string>
+    <string name="drawer_year_header">السنة %1$d</string>
+    <string name="drawer_gross_label">الإجمالي</string>
+    <string name="drawer_tax_label">عبء الضرائب</string>
+    <string name="drawer_net_label">النقد الصافي</string>
+    <string name="drawer_cola_label">تكلفة المعيشة الحقيقية</string>
+    <string name="drawer_quarter_format">الربع %1$d (الشهر %2$d): %3$s</string>
+
+    <!-- Offer Editor Sheet -->
+    <string name="editor_title_new">عرض عمل جديد</string>
+    <string name="editor_title_edit">تعديل عرض العمل</string>
+    <string name="field_company">اسم الشركة</string>
+    <string name="field_role">الدور / المستوى</string>
+    <string name="field_city_preset">إعدادات المدينة لتكلفة المعيشة</string>
+    <string name="field_cola_index">مؤشر تكلفة المعيشة (100 = متوسط أمريكا)</string>
+    <string name="field_base_salary">الراتب الأساسي (دولار/سنة)</string>
+    <string name="field_base_growth" formatted="false">النمو السنوي للجدارة (%)</string>
+    <string name="field_target_bonus" formatted="false">المكافأة المستهدفة (%)</string>
+    <string name="field_stretch_bonus" formatted="false">المكافأة الإضافية (%)</string>
+    <string name="field_sign_on">مكافأة التوقيع (دولار)</string>
+    <string name="field_clawback_months">استرداد مكافأة التوقيع (أشهر)</string>
+    <string name="field_relocation">معدل الانتقال (دولار)</string>
+    <string name="field_match_401k" formatted="false">مطابقة صاحب العمل 401(k) (%)</string>
+    <string name="field_rsu_grant">منحة RSU لـ 4 سنوات (دولار)</string>
+    <string name="field_effective_tax" formatted="false">معدل الضريبة الفعّال (%)</string>
+    <string name="field_vesting_curve">منحنى جدول الاستحقاق</string>
+    <string name="field_one_year_cliff">تطبيق منحنى RSU لمدة سنة واحدة</string>
+    <string name="action_save_offer">حفظ العرض</string>
+    <string name="action_delete_offer">حذف العرض</string>
+
+    <!-- AI Offer Letter Extractor -->
+    <string name="extractor_title">مستخرج خطابات العروض والمنح</string>
+    <string name="extractor_subtitle_pro">مدعوم بواسطة Gemini 2.5 Flash (مع النسخ الاحتياطي دون إنترنت) للنصوص الملصقة، ملفات PDF والصور.</string>
+    <string name="extractor_subtitle_free">محلل العروض بدون إنترنت مفعل. قم بالترقية للمحترف لتحليل ملفات PDF ولقطات الشاشة بـ Gemini 2.5 Flash.</string>
+    <string name="extractor_input_hint">الصق بريد العرض الإلكتروني، أو ملخص التعويضات، أو شروط RSU...</string>
+    <string name="action_extract_terms">استخراج الشروط</string>
+    <string name="action_pick_pdf_image">اختر ملف PDF / صورة</string>
+    <string name="extractor_preview_title">معاينة العرض المستخرج</string>
+    <string name="action_add_extracted_offer">إضافة إلى المقارنة</string>
+
+    <!-- Counter-Offer Simulator -->
+    <string name="counter_title">محاكي العرض المضاد</string>
+    <string name="counter_subtitle">نمذج قوة التفاوض قبل الرد على موظف التوظيف.</string>
+    <string name="counter_target_offer">عرض الأساس للمقابلة</string>
+    <string name="counter_base_delta">زيادة الراتب الأساسي: +%1$d%%</string>
+    <string name="counter_rsu_delta">زيادة منحة RSU: +%1$d%%</string>
+    <string name="counter_signon_delta">مكافأة توقيع إضافية: +%1$s</string>
+    <string name="counter_new_4y_cola">القوة الحقيقية لتكلفة المعيشة المتوقعة لـ 4 سنوات: %1$s</string>
+    <string name="action_save_counter_offer">حفظ كعرض مضاد جديد</string>
+
+    <!-- Export & Share Sheet -->
+    <string name="export_title">تصدير ومشاركة المصفوفة</string>
+    <string name="export_png_title">بطاقة درجات المقارنة بصيغة PNG</string>
+    <string name="export_png_desc">صورة حقوق ملكية وتكلفة معيشة عالية التباين للمشاركة.</string>
+    <string name="export_csv_title">جداول بيانات CSV سنة بسنة</string>
+    <string name="export_csv_desc">صفوف التدفق النقدي لـ 4 سنوات الآمنة للصيغ لبرنامج إكسل أو جداول بيانات جوجل.</string>
+    <string name="export_md_title">ملخص التعويضات بصيغة Markdown</string>
+    <string name="export_md_desc">جداول ملخص نظيفة جاهزة لبرامج Notion أو Obsidian أو البريد الإلكتروني.</string>
+    <string name="export_pdf_title">تقرير PDF تنفيذي (محترف)</string>
+    <string name="export_pdf_desc">تقرير PDF لإجمالي التعويضات ومنحنى الاستحقاق لـ 4 سنوات جاهز للاجتماعات.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">فتح ميزات CompPrism Pro</string>
+    <string name="paywall_subtitle">تفاوض بوضوح تام عبر عدد غير محدود من العروض، واستخراج ملفات PDF بالذكاء الاصطناعي، والنسخ الاحتياطي السحابي.</string>
+    <string name="paywall_benefit_1">عروض غير محدودة جنباً إلى جنب ومحاكي العرض المضاد</string>
+    <string name="paywall_benefit_2">محلل خطابات العروض لملفات PDF ولقطات الشاشة بـ Gemini 2.5 Flash</string>
+    <string name="paywall_benefit_3">تصدير تقارير PDF التنفيذية والمزامنة السحابية عبر أجهزة متعددة</string>
+    <string name="plan_monthly_title">الاشتراك الشهري المحترف</string>
+    <string name="plan_yearly_title">الاشتراك السنوي المحترف · أفضل قيمة</string>
+    <string name="plan_lifetime_title">فتح مدى الحياة</string>
+    <string name="action_continue_purchase">المتابعة عبر Google Play</string>
+    <string name="action_restore_purchases">استعادة المشتريات</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">إعدادات المحطة والمزامنة</string>
+    <string name="settings_appearance_section">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_dynamic_color">الألوان الديناميكية Material You</string>
+    <string name="settings_cloud_section">نسخ احتياطي سحابي اختياري</string>
+    <string name="settings_cloud_signed_out">وضع العمل بدون إنترنت فقط. سجّل الدخول اختيارياً للنسخ الاحتياطي للعروض الاحترافية.</string>
+    <string name="settings_cloud_signed_in">مسجل الدخول كـ: %1$s</string>
+    <string name="action_google_signin">تسجيل الدخول بواسطة Google</string>
+    <string name="action_google_signout">تسجيل الخروج</string>
+    <string name="action_sync_now">مزامنة العروض الآن</string>
+    <string name="settings_qa_section">ضمان الجودة والتقييم</string>
+    <string name="settings_test_pro_toggle">اختبار معاينة المحترف (فحص الجودة بدون إنترنت)</string>
+    <string name="settings_privacy_note" formatted="false">النمذجة الأساسية تعمل 100% على الجهاز بدون أي تتبع.</string>
+    <string name="action_open_privacy_policy">عرض سياسة الخصوصية</string>
+</resources>

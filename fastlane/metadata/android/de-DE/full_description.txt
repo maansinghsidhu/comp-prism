@@ -1,0 +1,9 @@
+CompPrism (`com.northfield.compprism`) ist ein hochpräzises, offline-fähiges Android-Vergütungsterminal für Softwareentwickler, Ingenieure und Führungskräfte. Vergleichen Sie Jobangebote präzise Seite an Seite:
+
+• Direktes Angebotsmatrix-Dashboard für Basisgehalt, Boni, 401(k)-Zuschüsse und RSU-Pakete.
+• Interaktives 4-Jahres-RSU-Cliff- und Aktien-Sensitivitäts-Canvas.
+• Detaillierte Quartals-Vesting-Schublade mit 1-Jahr-Cliff und Rückzahlungsfristen.
+• KI-Angebotsextraktor (unterstützt durch Gemini 2.5 Flash mit robustem Offline-Modus).
+• Gegenangebots-Simulator zur strategischen Verhandlungsvorbereitung.
+• Umfassende Exporte: PNG-Vergleichskarten, CSV-Tabellen und Executive-PDF-Berichte.
+• 100% lokal und datenschutzfreundlich mit optionalem Firebase Cloud-Backup.

@@ -1,0 +1,14 @@
+Avalie propostas de emprego em tecnologia e cargos executivos com precisão cirúrgica. O CompPrism modela penhascos de consolidação RSU de 4 anos, cláusulas de retenção de bônus de assinatura, carga tributária marginal, aportes 401(k) e normalização do poder de compra COLA lado a lado, funcionando 100% offline e sem barreiras de cadastro obrigatório.
+
+PRINCIPAIS RECURSOS
+• Matriz de Ofertas Lado a Lado: Compare crescimento salarial base, bônus alvo e estendido, concessões RSU, impostos efetivos e o poder de compra líquido real ajustado pelo COLA.
+• Tela Interativa de RSU de 4 Anos e Sensibilidade: Arraste multiplicadores de preço de ações (-50% a +200%), índices COLA e taxas de impostos para testar a resiliência dos seus ganhos em ações.
+• Painel de Consolidação Expansível: Inspecione marcos trimestrais dos Anos 1 a 4, picos de penhasco no Mês 12 e janelas de devolução de bônus de assinatura.
+• Compartilhamento Direto Android: Compartilhe e-mails de proposta, textos ou arquivos PDF diretamente do Gmail e gerenciador de arquivos para o CompPrism.
+• Exportações Instantâneas: Compartilhe cartões PNG de pontuação comparativa de alto contraste, planilhas CSV seguras para fórmulas e resumos em Markdown.
+
+COMPPRISM PRO
+• Colunas de ofertas ilimitadas e simulador de negociação de contrapropostas.
+• Extractor de cartas de proposta por IA (Gemini 2.5 Flash) para PDFs e capturas.
+• Exportação de relatórios executivos de remuneração em formato PDF.
+• Backup opcional na nuvem entre dispositivos via login do Google.

@@ -1,0 +1,14 @@
+Évaluez vos offres d'emploi dans la tech et les postes de direction avec une précision chirurgicale. CompPrism modélise les paliers d'acquisition RSU sur 4 ans, les clauses de restitution de bonus, la pression fiscale marginale, l'abondement 401(k) et la normalisation du pouvoir d'achat COLA côte à côte, fonctionnant à 100 % hors ligne sans mur d'inscription obligatoire.
+
+FONCTIONNALITÉS CLÉS
+• Matrice d'Offres Côte à Côte : Comparez la progression du salaire de base, les bonus cibles et étendus, les attributions RSU, l'impôt effectif et le pouvoir d'achat net réel ajusté au COLA.
+• Canevas Interactif RSU et Sensibilité : Glissez les multiplicateurs de cours boursier (-50 % à +200 %), les indices COLA et les taux d'imposition pour tester la résistance de vos gains en actions.
+• Tiroir d'Acquisition Évolutif : Inspectez les jalons trimestriels des Années 1 à 4, les pics de paliers au Mois 12 et les périodes de restitution de bonus de signature.
+• Destination de Partage Android : Partagez des e-mails d'offre, du texte ou des fichiers PDF directement depuis Gmail et l'explorateur de fichiers vers CompPrism.
+• Exportations Instantanées : Partagez des fiches de score PNG de comparaison à fort contraste, des tableurs CSV sécurisés pour les formules et des résumés Markdown.
+
+COMPPRISM PRO
+• Colonnes d'offres illimitées et simulateur de négociation de contre-offres.
+• Extracteur de lettres d'offre par IA (Gemini 2.5 Flash) pour PDF et captures.
+• Exportation de briefings exécutifs de rémunération au format PDF.
+• Sauvegarde cloud multi-appareil optionnelle via la connexion Google.
